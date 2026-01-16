@@ -1,0 +1,992 @@
+;Year;City;Education;Marital Status;Customer Type;Channel;Promotion Segment;Gender;Age;Income;Number Of Children;Recency Days;Wine Spendings;Meat Spendings;Monthly Website Visits;Average Basket Value;Response
+217;2023;Istanbul;High School;Single;Loyal;Web;Low Sensitivity;Female;43;28041.14;0;40;58.65;48.47;7;10.0;False
+841;2024;Bursa;Bachelor;Married;New;Web;High Sensitivity;Male;27;42872.53;1;40;57.84;30.04;9;10.63;False
+634;2020;Konya;Bachelor;Married;New;Store;Medium Sensitivity;Female;32;33796.27;2;71;36.45;33.4;4;22.85;False
+415;2019;Adana;Master;Single;New;Web;High Sensitivity;Male;28;29145.14;0;95;94.62;10.06;3;23.89;True
+588;2020;Bursa;High School;Married;Loyal;Catalog;Low Sensitivity;Female;38;27340.34;0;40;41.75;85.67;4;23.95;False
+25;2020;Istanbul;High School;Divorced;New;Web;Medium Sensitivity;Female;40;31880.79;0;40;37.41;114.33;5;24.36;False
+247;2022;Istanbul;High School;Married;New;Web;Low Sensitivity;Male;32;32280.0;2;81;78.92;7.02;3;24.49;False
+362;2020;Istanbul;Master;Single;Loyal;Web;Medium Sensitivity;Male;55;31903.38;0;72;60.15;16.82;8;24.66;False
+522;2024;Antalya;Bachelor;Together;New;Store;Medium Sensitivity;Female;37;31642.5;0;40;62.79;53.43;4;25.04;False
+925;2023;Adana;Bachelor;Single;Loyal;Store;Medium Sensitivity;Female;33;38417.45;0;96;13.23;84.39;3;26.82;False
+893;2020;Kayseri;High School;Single;New;Web;Medium Sensitivity;Male;33;56559.93;0;60;21.11;11.8;6;27.35;False
+63;2023;Istanbul;Bachelor;Together;Loyal;Web;Medium Sensitivity;Male;42;42446.79;1;48;12.4;29.17;7;28.02;False
+84;2022;Antalya;High School;Married;Loyal;Web;Low Sensitivity;Male;52;44953.06;0;103;74.92;23.61;6;28.35;False
+806;2020;Izmir;Master;Together;New;Store;High Sensitivity;Male;37;29905.96;1;74;65.24;24.36;1;28.8;False
+734;2021;Istanbul;Bachelor;Single;New;Web;Medium Sensitivity;Female;37;49772.49;0;40;109.67;21.63;8;30.43;False
+32;2023;Bursa;Bachelor;Married;New;Web;Medium Sensitivity;Female;19;46471.48;1;71;23.87;43.78;11;31.78;False
+264;2023;Ankara;Master;Single;New;Web;Medium Sensitivity;Female;30;16763.45;0;63;55.19;48.93;5;32.88;False
+506;2024;Kayseri;Basic;Single;New;Store;Medium Sensitivity;Male;43;21846.12;0;49;38.01;44.2;6;33.29;False
+300;2020;Ankara;High School;Married;New;Web;Low Sensitivity;Male;45;42626.67;1;85;46.49;46.2;11;34.08;False
+936;2019;Adana;Basic;Married;New;Store;Medium Sensitivity;Male;20;28746.11;0;40;61.13;84.76;3;36.04;False
+911;2022;Bursa;High School;Single;New;Web;High Sensitivity;Female;44;34617.22;0;96;43.18;79.68;7;37.67;False
+516;2020;Gaziantep;High School;Single;New;Store;Low Sensitivity;Female;34;30022.23;0;91;62.04;62.7;2;38.02;False
+383;2020;Istanbul;Bachelor;Married;New;Web;Low Sensitivity;Male;37;39576.08;1;79;28.98;70.61;10;39.04;False
+387;2022;Adana;High School;Single;New;Store;High Sensitivity;Female;42;24321.28;0;55;73.34;25.84;6;41.01;False
+349;2022;Istanbul;High School;Together;New;Web;Medium Sensitivity;Male;37;27693.7;0;53;53.45;38.67;6;41.02;False
+321;2021;Konya;Master;Married;Loyal;Store;High Sensitivity;Female;35;70049.25;1;51;19.31;9.77;5;41.43;True
+759;2023;Antalya;High School;Married;New;Store;Low Sensitivity;Male;35;15308.35;0;48;51.39;57.9;3;43.56;False
+719;2023;Eskisehir;Bachelor;Married;New;Web;Medium Sensitivity;Male;20;29900.14;0;33;32.8;39.12;2;43.68;False
+15;2022;Izmir;High School;Divorced;Loyal;Store;High Sensitivity;Female;53;32128.52;0;95;57.49;79.37;4;43.98;False
+670;2022;Konya;Bachelor;Married;Loyal;Store;Medium Sensitivity;Male;23;26037.61;0;80;33.8;97.66;6;45.13;False
+517;2022;Gaziantep;High School;Married;New;Web;Medium Sensitivity;Male;34;29414.24;1;84;105.74;25.28;5;45.19;False
+232;2020;Bursa;Bachelor;Single;New;Web;High Sensitivity;Female;35;22922.79;0;44;46.16;50.78;6;45.26;False
+205;2022;Eskisehir;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;39;45193.59;1;82;78.1;29.16;4;45.95;False
+158;2021;Antalya;Bachelor;Married;Loyal;Store;Medium Sensitivity;Female;51;39596.24;2;44;47.58;28.19;2;46.95;False
+949;2022;Izmir;Bachelor;Married;New;Store;Medium Sensitivity;Female;19;24506.9;0;43;15.62;81.43;4;47.18;False
+905;2023;Bursa;Basic;Together;New;Web;Low Sensitivity;Female;31;17690.65;1;94;97.98;66.03;7;47.96;False
+499;2024;Istanbul;High School;Together;Loyal;Store;High Sensitivity;Male;43;36659.04;0;35;46.09;27.01;4;48.53;True
+395;2024;Izmir;Phd;Married;New;Web;Medium Sensitivity;Female;32;70507.73;1;76;39.75;31.41;5;49.94;False
+971;2023;Istanbul;Bachelor;Married;New;Store;Low Sensitivity;Female;44;42937.34;3;63;32.89;65.18;5;50.49;False
+172;2020;Gaziantep;Bachelor;Married;New;Web;High Sensitivity;Male;35;48967.99;3;68;57.42;37.61;6;50.64;False
+26;2024;Kayseri;Bachelor;Single;New;Web;High Sensitivity;Male;18;38965.76;0;93;26.36;111.53;7;51.21;False
+338;2023;Istanbul;Bachelor;Married;New;Store;Medium Sensitivity;Male;55;58737.43;1;40;25.6;123.2;2;51.43;False
+1006;2021;Adana;High School;Single;New;Store;Low Sensitivity;Female;35;28271.56;0;61;30.94;88.45;1;51.68;False
+914;2021;Adana;High School;Single;New;Store;Low Sensitivity;Female;35;28271.56;0;61;30.94;88.45;1;51.68;False
+787;2023;Istanbul;Master;Divorced;Loyal;Store;Medium Sensitivity;Female;36;65339.55;0;94;63.4;38.08;6;51.69;False
+43;2020;Gaziantep;Basic;Single;New;Web;Medium Sensitivity;Male;42;41871.48;0;30;25.14;40.93;8;51.84;False
+400;2020;Izmir;Basic;Married;New;Web;Medium Sensitivity;Female;47;18169.24;1;40;99.89;94.71;7;51.97;False
+901;2020;Antalya;Bachelor;Married;Loyal;Web;Low Sensitivity;Male;59;42015.25;2;55;55.99;38.23;6;52.43;False
+975;2022;Ankara;Basic;Married;Loyal;Store;Low Sensitivity;Female;59;40451.18;2;47;40.83;47.1;1;52.52;False
+919;2023;Kayseri;Bachelor;Single;New;Web;Low Sensitivity;Female;35;36230.2;0;47;54.29;40.62;6;52.98;False
+268;2023;Adana;Bachelor;Divorced;New;Web;Medium Sensitivity;Female;33;53682.05;0;27;25.93;22.33;7;53.29;False
+791;2020;Gaziantep;Bachelor;Single;New;Web;Low Sensitivity;Female;31;48920.57;0;105;90.4;51.21;8;54.02;False
+57;2020;Eskisehir;Basic;Widow;Loyal;Store;High Sensitivity;Male;55;38806.06;0;70;49.89;69.77;3;54.86;False
+203;2020;Bursa;Master;Together;New;Store;Low Sensitivity;Male;30;51197.84;1;27;29.46;25.87;5;55.19;False
+730;2021;Bursa;High School;Married;New;Store;High Sensitivity;Female;69;18871.02;0;102;153.68;31.08;3;55.51;False
+231;2021;Izmir;Master;Together;Loyal;Store;High Sensitivity;Male;51;48626.75;2;63;56.66;42.72;7;55.76;False
+75;2024;Izmir;Bachelor;Married;New;Store;Low Sensitivity;Female;35;40993.28;0;42;55.83;31.93;0;55.86;False
+567;2020;Antalya;Bachelor;Widow;New;Store;Medium Sensitivity;Male;56;23844.01;1;40;66.06;44.86;5;56.08;False
+307;2023;Bursa;High School;Married;New;Web;Low Sensitivity;Female;59;25904.03;0;45;65.05;50.14;1;57.08;False
+447;2020;Konya;Bachelor;Divorced;New;Web;High Sensitivity;Female;37;50650.35;0;70;84.46;22.03;12;57.09;False
+817;2023;Kayseri;High School;Married;New;Web;Medium Sensitivity;Male;54;29757.03;0;37;56.34;44.55;7;57.1;True
+556;2019;Gaziantep;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;42;34619.82;0;20;56.22;20.1;9;57.67;False
+495;2022;Ankara;Bachelor;Married;New;Store;Medium Sensitivity;Female;45;60676.3;0;91;50.31;66.69;6;58.29;False
+966;2019;Adana;High School;Together;Loyal;Store;Medium Sensitivity;Female;58;29546.38;0;24;42.06;47.52;6;58.51;False
+754;2023;Antalya;Master;Married;New;Store;Low Sensitivity;Male;68;31546.57;0;53;50.99;67.33;1;58.51;False
+626;2023;Eskisehir;High School;Married;New;Web;High Sensitivity;Male;33;25702.05;1;80;97.07;59.48;7;58.66;False
+304;2023;Izmir;High School;Single;Loyal;Web;High Sensitivity;Female;47;26090.37;2;72;87.35;60.07;5;58.75;False
+808;2020;Konya;Bachelor;Divorced;Loyal;Store;Low Sensitivity;Female;28;58702.03;0;94;95.21;29.24;6;59.01;False
+295;2021;Istanbul;Bachelor;Married;Loyal;Store;Medium Sensitivity;Male;25;39248.41;0;24;28.38;48.55;6;59.31;False
+86;2019;Izmir;Bachelor;Together;New;Web;High Sensitivity;Male;34;34610.54;0;68;74.81;57.24;9;59.52;False
+22;2022;Izmir;Master;Together;New;Store;Low Sensitivity;Male;60;18792.54;0;48;93.83;39.54;4;59.59;False
+151;2024;Kayseri;High School;Married;New;Store;Medium Sensitivity;Female;55;17957.56;0;42;79.55;48.63;2;59.67;False
+827;2024;Adana;Bachelor;Single;Loyal;Web;High Sensitivity;Female;18;44457.75;0;37;39.88;45.75;7;60.46;False
+8;2023;Istanbul;High School;Married;Loyal;Store;Medium Sensitivity;Female;37;47863.67;1;95;73.02;71.57;6;60.82;False
+70;2020;Konya;High School;Single;New;Store;Low Sensitivity;Female;30;18138.63;1;60;118.36;33.18;5;61.86;False
+782;2022;Ankara;Bachelor;Married;New;Web;High Sensitivity;Female;47;57632.23;1;47;46.91;33.44;5;62.1;False
+121;2024;Gaziantep;Master;Married;New;Store;Medium Sensitivity;Female;42;80125.6;0;47;29.36;19.5;3;62.77;False
+254;2022;Izmir;High School;Single;New;Store;Low Sensitivity;Male;58;40146.2;1;60;48.94;72.44;8;62.88;False
+406;2021;Izmir;Master;Married;New;Web;Low Sensitivity;Female;29;37814.6;1;99;101.15;66.42;3;63.02;False
+173;2024;Eskisehir;Bachelor;Together;New;Store;High Sensitivity;Male;39;38234.6;1;13;20.72;52.95;1;63.31;False
+575;2021;Ankara;Bachelor;Married;Loyal;Web;High Sensitivity;Male;61;55176.62;1;49;70.36;18.1;6;63.39;False
+1004;2023;Adana;Bachelor;Married;New;Store;Low Sensitivity;Female;43;26820.92;0;102;53.35;134.79;3;63.73;False
+908;2023;Adana;Bachelor;Married;New;Store;Low Sensitivity;Female;43;26820.92;0;102;53.35;134.79;3;63.73;False
+783;2021;Istanbul;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;45;28868.2;3;38;28.2;87.27;9;63.8;False
+627;2024;Izmir;Bachelor;Married;Loyal;Store;High Sensitivity;Female;50;41533.51;0;13;13.85;56.7;8;64.23;True
+981;2022;Eskisehir;Basic;Married;New;Store;High Sensitivity;Female;61;22644.74;1;70;119.6;41.63;6;64.79;False
+416;2021;Kayseri;Bachelor;Married;New;Store;Low Sensitivity;Female;55;47102.85;0;20;44.7;27.65;2;65.47;False
+61;2020;Kayseri;Bachelor;Divorced;Loyal;Web;High Sensitivity;Female;43;41287.54;1;67;65.75;66.76;8;65.71;False
+876;2021;Adana;Bachelor;Single;Loyal;Store;High Sensitivity;Male;47;46111.39;1;101;70.56;92.27;7;65.85;False
+505;2022;Kayseri;Bachelor;Together;Loyal;Store;Medium Sensitivity;Male;58;22201.9;0;62;108.35;47.23;3;66.13;False
+558;2023;Bursa;Bachelor;Single;Loyal;Store;Medium Sensitivity;Female;18;41812.02;0;46;43.53;66.46;4;66.34;False
+112;2024;Eskisehir;Bachelor;Together;New;Web;Medium Sensitivity;Female;34;29605.4;0;90;46.22;130.24;6;66.74;False
+34;2023;Istanbul;High School;Single;New;Web;Low Sensitivity;Male;36;14621.43;0;24;46.52;80.68;9;67.26;False
+382;2024;Bursa;Basic;Together;Loyal;Web;Medium Sensitivity;Male;50;28976.6;1;14;57.26;38.5;4;67.45;False
+545;2021;Istanbul;High School;Single;Loyal;Web;Medium Sensitivity;Male;32;36739.34;0;34;28.58;78.57;7;67.92;True
+472;2021;Antalya;Bachelor;Married;New;Web;Medium Sensitivity;Female;33;55450.59;0;65;68.37;45.62;8;68.05;False
+900;2021;Adana;Basic;Married;New;Web;High Sensitivity;Female;41;13328.98;0;38;66.24;80.99;6;68.84;False
+318;2020;Gaziantep;Bachelor;Single;Loyal;Store;High Sensitivity;Male;39;37189.14;0;54;24.4;105.86;4;68.99;False
+518;2022;Eskisehir;Bachelor;Married;New;Web;Medium Sensitivity;Male;55;33349.26;2;26;79.18;26.18;3;69.03;False
+107;2019;Antalya;Bachelor;Married;Loyal;Store;Low Sensitivity;Female;59;56604.79;3;30;40.78;35.52;3;69.25;False
+860;2020;Izmir;Basic;Single;New;Web;Low Sensitivity;Male;38;24927.46;0;103;182.76;19.64;7;69.46;False
+622;2022;Antalya;Bachelor;Together;Loyal;Web;Medium Sensitivity;Male;45;31771.7;0;6;45.8;41.05;4;69.58;False
+744;2023;Eskisehir;High School;Divorced;Loyal;Web;High Sensitivity;Female;43;41073.12;0;23;37.6;55.68;7;70.36;False
+283;2020;Istanbul;Bachelor;Divorced;New;Store;Low Sensitivity;Male;20;35693.24;0;54;66.6;68.48;6;70.45;False
+766;2023;Istanbul;Bachelor;Single;New;Store;Low Sensitivity;Female;46;49386.42;0;70;54.09;79.28;10;70.86;False
+65;2024;Istanbul;Basic;Single;New;Catalog;Low Sensitivity;Male;50;32271.1;0;40;114.23;32.49;4;70.91;False
+702;2023;Antalya;High School;Married;Loyal;Store;Low Sensitivity;Male;47;38680.44;0;83;85.8;78.15;7;71.32;False
+178;2022;Bursa;Basic;Together;Loyal;Web;High Sensitivity;Male;51;39049.48;1;43;76.47;43.62;7;71.49;False
+887;2020;Kayseri;Master;Together;Loyal;Store;Medium Sensitivity;Female;28;51940.24;2;23;13.69;66.18;2;71.68;False
+87;2020;Antalya;Bachelor;Single;New;Store;Medium Sensitivity;Female;43;48673.96;0;22;33.91;50.63;2;72.24;False
+882;2022;Ankara;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;45;56220.63;0;40;121.45;65.92;8;72.43;True
+533;2024;Konya;Bachelor;Single;New;Web;Medium Sensitivity;Female;39;27766.97;0;62;116.0;42.98;10;72.45;False
+119;2022;Adana;Master;Married;New;Store;Low Sensitivity;Female;56;85146.38;0;53;35.85;30.4;6;72.75;False
+552;2022;Gaziantep;High School;Married;New;Web;High Sensitivity;Male;41;18564.27;1;41;59.13;91.0;5;72.82;False
+475;2024;Istanbul;Basic;Married;Loyal;Web;High Sensitivity;Female;57;25722.34;0;42;96.1;45.66;9;73.35;False
+284;2024;Konya;High School;Married;New;Web;High Sensitivity;Female;44;22536.32;1;35;95.26;43.67;5;73.44;False
+143;2024;Bursa;Phd;Single;Loyal;Store;Low Sensitivity;Male;31;48373.37;0;21;62.85;23.63;7;73.66;False
+348;2021;Bursa;Bachelor;Divorced;Loyal;Store;Low Sensitivity;Male;50;13063.93;0;61;40.53;141.49;4;73.96;False
+979;2020;Konya;Master;Single;New;Store;Low Sensitivity;Male;43;47431.19;1;75;78.84;68.82;5;74.16;False
+97;2023;Bursa;Basic;Married;New;Web;Medium Sensitivity;Male;45;24296.7;1;84;108.55;82.79;5;74.27;False
+999;2021;Ankara;Basic;Single;Loyal;Web;Low Sensitivity;Female;31;29068.55;0;46;109.1;33.84;10;74.27;True
+968;2023;Gaziantep;High School;Single;Loyal;Web;Medium Sensitivity;Female;42;38086.89;0;11;56.92;34.77;8;74.3;False
+512;2023;Ankara;Bachelor;Together;New;Store;Medium Sensitivity;Male;45;60096.56;1;40;62.16;109.64;5;74.77;False
+29;2019;Bursa;High School;Married;New;Store;Low Sensitivity;Male;57;35147.66;0;20;51.0;55.71;1;74.81;False
+686;2023;Kayseri;Basic;Married;New;Store;Low Sensitivity;Female;33;32364.32;2;23;36.02;78.19;3;74.91;False
+44;2023;Izmir;Bachelor;Together;New;Store;High Sensitivity;Male;24;49344.02;0;84;117.1;39.22;3;75.05;False
+786;2019;Antalya;Master;Together;New;Store;Low Sensitivity;Male;45;58460.45;0;47;78.47;24.8;7;75.37;False
+294;2024;Eskisehir;Master;Together;New;Store;Medium Sensitivity;Female;37;28782.24;1;31;41.61;87.67;10;75.53;False
+390;2024;Gaziantep;High School;Together;Loyal;Store;Low Sensitivity;Female;43;44220.5;0;10;64.7;19.37;5;75.61;False
+23;2020;Gaziantep;High School;Married;Loyal;Web;Low Sensitivity;Female;47;36688.39;1;40;81.32;131.7;6;75.71;True
+145;2023;Bursa;Master;Together;New;Store;Low Sensitivity;Female;53;36862.02;0;31;71.02;47.02;4;75.81;False
+689;2021;Istanbul;Bachelor;Married;New;Store;Medium Sensitivity;Female;47;29043.41;0;49;96.23;52.91;4;75.86;False
+202;2020;Ankara;Bachelor;Married;New;Web;Medium Sensitivity;Female;57;36710.41;0;83;57.54;117.67;6;75.93;False
+170;2021;Istanbul;High School;Married;Loyal;Web;Medium Sensitivity;Male;52;44083.56;0;89;107.84;64.19;6;76.48;False
+68;2020;Ankara;Basic;Married;Loyal;Store;Low Sensitivity;Male;64;30504.1;0;16;75.14;37.43;3;76.72;False
+875;2020;Bursa;Master;Together;New;Store;Medium Sensitivity;Male;36;38199.24;0;27;52.03;61.53;6;76.82;False
+256;2022;Eskisehir;Bachelor;Married;New;Store;Medium Sensitivity;Female;38;38105.24;1;53;76.42;65.82;2;76.92;True
+597;2024;Ankara;Basic;Married;Loyal;Store;Low Sensitivity;Male;59;26842.7;0;41;60.51;85.73;2;77.31;False
+457;2021;Konya;Basic;Together;Loyal;Store;High Sensitivity;Female;39;37209.9;0;69;73.36;88.35;1;77.31;False
+53;2021;Eskisehir;Bachelor;Married;New;Web;High Sensitivity;Female;35;84718.25;0;52;55.03;19.12;5;77.36;False
+910;2021;Ankara;Basic;Married;New;Web;High Sensitivity;Male;47;30735.7;0;47;66.89;80.52;8;77.46;False
+795;2021;Izmir;Master;Widow;Loyal;Web;Low Sensitivity;Male;41;41071.42;0;63;73.77;76.57;5;77.74;False
+125;2019;Adana;Bachelor;Married;Loyal;Store;Low Sensitivity;Female;38;45929.91;0;95;53.06;125.23;4;77.8;False
+96;2023;Bursa;Bachelor;Married;Loyal;Web;Low Sensitivity;Male;44;29919.66;3;85;160.41;30.26;7;77.8;False
+912;2020;Antalya;High School;Widow;Loyal;Store;High Sensitivity;Female;66;40070.01;0;27;94.21;18.59;4;77.9;False
+855;2024;Antalya;Master;Together;Loyal;Web;High Sensitivity;Male;32;36877.11;1;33;51.36;72.76;9;77.97;True
+725;2023;Adana;Bachelor;Together;New;Store;Medium Sensitivity;Female;47;34975.04;1;69;112.14;54.51;2;78.24;False
+377;2021;Antalya;High School;Divorced;New;Web;Low Sensitivity;Female;35;51024.93;0;100;68.31;109.31;7;78.51;False
+302;2023;Kayseri;Bachelor;Divorced;Loyal;Catalog;Medium Sensitivity;Female;40;31785.26;0;40;111.82;40.72;4;78.53;False
+757;2019;Kayseri;High School;Divorced;New;Web;High Sensitivity;Female;50;27198.02;1;38;92.51;52.43;9;78.68;False
+816;2023;Istanbul;High School;Divorced;New;Web;Medium Sensitivity;Male;22;47158.95;0;102;150.41;35.41;3;78.73;True
+996;2022;Bursa;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;29;33029.59;0;82;74.98;109.97;7;78.95;True
+113;2021;Istanbul;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;56;37485.83;0;51;63.35;81.49;5;79.05;True
+491;2022;Ankara;Bachelor;Married;New;Web;High Sensitivity;Female;52;41725.28;2;46;27.87;106.0;10;79.41;False
+344;2022;Adana;Master;Divorced;Loyal;Store;High Sensitivity;Male;52;35808.27;0;94;107.44;88.07;2;79.78;False
+984;2024;Istanbul;Bachelor;Married;Loyal;Store;Medium Sensitivity;Male;35;37978.89;0;26;51.75;66.45;6;79.79;False
+784;2022;Adana;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;38;33795.11;1;44;99.98;44.36;9;80.02;False
+196;2023;Bursa;Master;Married;Loyal;Store;Medium Sensitivity;Male;54;53977.6;0;33;31.66;71.36;5;80.04;True
+490;2020;Antalya;High School;Together;Loyal;Web;High Sensitivity;Male;47;29276.21;1;40;104.52;42.49;7;80.28;False
+986;2024;Ankara;High School;Divorced;New;Web;High Sensitivity;Female;50;35085.4;0;71;104.37;68.55;8;80.57;False
+938;2024;Bursa;Basic;Married;New;Store;Low Sensitivity;Male;32;46076.01;1;40;144.52;56.06;2;80.58;False
+378;2024;Izmir;High School;Married;New;Store;Low Sensitivity;Male;42;52655.84;0;56;34.17;97.0;4;80.67;False
+471;2020;Istanbul;Bachelor;Married;New;Web;Medium Sensitivity;Female;57;53969.44;0;38;47.66;62.52;5;80.97;False
+435;2022;Izmir;Master;Married;Loyal;Store;Low Sensitivity;Female;43;69226.69;2;22;65.03;5.75;4;81.11;False
+815;2021;Ankara;Bachelor;Single;Loyal;Store;Medium Sensitivity;Male;40;52904.51;0;51;88.85;37.34;5;81.13;False
+411;2024;Izmir;Master;Married;Loyal;Web;Low Sensitivity;Female;33;41252.11;1;26;70.1;46.07;6;81.3;False
+760;2022;Istanbul;Master;Married;New;Web;High Sensitivity;Female;20;47426.88;0;62;87.02;59.48;5;81.32;False
+903;2024;Bursa;Bachelor;Married;Loyal;Web;High Sensitivity;Female;18;57454.85;1;56;90.44;35.5;7;81.63;False
+713;2019;Istanbul;Bachelor;Single;New;Store;High Sensitivity;Female;42;40611.22;0;38;81.83;49.05;5;81.67;False
+982;2022;Istanbul;Master;Married;New;Store;Medium Sensitivity;Male;44;49024.54;0;24;61.82;41.66;4;81.73;False
+193;2023;Antalya;Bachelor;Married;New;Web;Low Sensitivity;Male;49;42542.21;0;59;62.55;88.54;5;81.73;False
+797;2024;Ankara;Bachelor;Married;New;Catalog;Low Sensitivity;Female;39;23337.13;1;40;86.84;78.46;7;81.78;False
+950;2023;Gaziantep;High School;Single;New;Web;Low Sensitivity;Male;40;21413.92;0;98;182.13;42.45;4;81.85;False
+741;2020;Istanbul;Bachelor;Married;New;Catalog;Medium Sensitivity;Female;36;56755.91;0;87;67.42;21.04;5;81.86;False
+703;2022;Adana;Bachelor;Together;New;Web;Medium Sensitivity;Male;46;33865.81;0;61;83.79;82.56;7;81.99;False
+331;2024;Ankara;Bachelor;Together;New;Store;Medium Sensitivity;Female;22;47369.79;0;51;66.4;69.48;8;82.03;False
+665;2023;Kayseri;High School;Divorced;New;Web;Low Sensitivity;Female;45;43598.22;0;28;65.21;51.7;6;82.38;False
+299;2022;Istanbul;Master;Married;New;Store;Low Sensitivity;Male;28;47755.45;1;38;75.51;46.3;3;82.4;False
+131;2019;Konya;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;45;37682.16;0;41;79.44;61.36;5;82.99;False
+894;2023;Bursa;Bachelor;Married;Loyal;Store;Medium Sensitivity;Male;47;42232.62;0;42;24.34;111.0;5;83.02;False
+851;2021;Gaziantep;Bachelor;Married;New;Catalog;Low Sensitivity;Male;33;42146.08;1;79;90.51;12.62;1;83.04;False
+67;2023;Gaziantep;High School;Single;New;Store;Medium Sensitivity;Female;29;38975.15;0;35;113.34;19.28;4;83.12;False
+544;2022;Istanbul;Bachelor;Divorced;Loyal;Store;High Sensitivity;Female;36;31848.99;0;32;78.75;61.07;9;83.18;False
+366;2021;Adana;High School;Single;Loyal;Web;Medium Sensitivity;Female;33;70942.55;0;33;15.2;68.98;7;83.25;False
+720;2020;Adana;High School;Single;New;Web;High Sensitivity;Male;32;41678.85;0;40;161.81;47.85;4;83.26;False
+187;2024;Istanbul;Bachelor;Divorced;New;Web;Low Sensitivity;Female;38;24440.94;0;23;90.93;51.85;7;84.28;False
+530;2024;Ankara;Bachelor;Married;New;Web;Medium Sensitivity;Female;39;27377.28;1;29;69.83;75.47;5;84.42;False
+696;2020;Antalya;Bachelor;Married;Loyal;Web;High Sensitivity;Male;35;72886.51;1;39;32.16;58.12;7;84.56;False
+388;2023;Izmir;Master;Together;New;Web;Medium Sensitivity;Female;33;31421.93;0;34;112.21;35.42;8;85.93;True
+502;2019;Ankara;Basic;Married;New;Web;Medium Sensitivity;Female;29;36395.09;0;30;59.53;76.71;6;86.05;False
+613;2022;Gaziantep;High School;Together;Loyal;Web;Low Sensitivity;Female;41;29267.78;1;37;86.71;68.14;6;86.38;True
+182;2023;Kayseri;Bachelor;Married;Loyal;Web;Low Sensitivity;Male;30;37523.66;1;21;84.79;41.47;4;86.86;False
+693;2019;Eskisehir;High School;Married;New;Store;Low Sensitivity;Male;52;26589.54;3;66;161.13;31.07;6;87.38;False
+589;2022;Istanbul;Bachelor;Together;Loyal;Store;High Sensitivity;Male;29;30791.14;0;59;96.93;81.57;4;87.41;False
+832;2024;Antalya;Master;Married;Loyal;Store;Low Sensitivity;Female;32;27833.5;2;34;86.49;69.52;3;87.67;False
+721;2024;Konya;High School;Married;Loyal;Web;Medium Sensitivity;Female;33;20681.17;2;20;77.91;73.65;5;87.9;False
+120;2023;Bursa;High School;Single;Loyal;Web;Medium Sensitivity;Male;50;43895.04;0;49;82.05;67.51;6;87.97;False
+542;2022;Ankara;High School;Single;New;Store;Low Sensitivity;Female;26;76491.12;0;59;55.84;57.45;7;88.1;False
+577;2021;Konya;Master;Together;New;Web;High Sensitivity;Male;41;34015.61;1;29;110.95;32.27;6;88.58;False
+404;2024;Ankara;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;48;35328.17;1;67;148.04;34.75;12;88.6;False
+285;2021;Izmir;High School;Widow;Loyal;Store;High Sensitivity;Female;40;54831.74;1;56;104.88;37.73;5;88.7;True
+906;2022;Ankara;Bachelor;Together;Loyal;Store;Low Sensitivity;Male;43;57740.3;0;48;61.02;68.96;6;88.88;False
+572;2019;Adana;Bachelor;Married;Loyal;Store;Medium Sensitivity;Female;60;26432.92;1;22;122.28;24.98;9;88.94;False
+429;2021;Gaziantep;Master;Single;New;Catalog;High Sensitivity;Male;28;53492.6;0;106;98.47;28.92;7;89.26;False
+179;2019;Ankara;Bachelor;Together;New;Catalog;Low Sensitivity;Male;38;39992.78;1;82;86.31;34.74;3;89.37;False
+836;2023;Ankara;High School;Divorced;Loyal;Store;Medium Sensitivity;Male;20;21486.17;0;41;111.32;64.82;4;89.47;False
+916;2023;Konya;Master;Married;New;Web;High Sensitivity;Male;28;47340.52189707366;0;40;76.5;70.35;4;89.54;False
+237;2024;Izmir;Bachelor;Widow;New;Web;Low Sensitivity;Male;45;49843.08;0;63;61.23;98.0;8;89.65;False
+100;2024;Gaziantep;High School;Married;New;Web;Medium Sensitivity;Male;26;45401.56;0;94;112.92;87.59;3;90.2;False
+91;2022;Ankara;Bachelor;Married;New;Web;Low Sensitivity;Female;49;30069.2;1;35;71.24;87.6;7;90.42;False
+527;2019;Antalya;High School;Together;Loyal;Store;Low Sensitivity;Male;45;39948.81;1;33;69.31;73.08;7;90.47;False
+279;2021;Istanbul;High School;Married;Loyal;Web;Low Sensitivity;Male;31;34943.67;1;32;49.66;99.55;4;90.82;True
+99;2023;Ankara;High School;Married;Loyal;Store;Low Sensitivity;Male;44;42781.79;2;31;70.46;66.79;3;91.11;False
+246;2020;Konya;Bachelor;Together;Loyal;Store;Medium Sensitivity;Male;60;54098.26;0;64;90.54;66.51;1;91.26;False
+598;2021;Konya;Basic;Married;Loyal;Web;Medium Sensitivity;Male;51;33266.58;1;49;111.21;59.88;5;91.31;False
+240;2020;Gaziantep;High School;Married;Loyal;Store;Medium Sensitivity;Male;21;27460.89;2;14;61.69;79.72;7;91.34;False
+711;2024;Kayseri;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;47;61801.54;0;74;45.11;112.09;8;91.5;False
+833;2022;Bursa;Bachelor;Together;Loyal;Web;Medium Sensitivity;Female;46;39515.08;1;57;135.05;36.66;11;91.85;False
+554;2024;Adana;Bachelor;Together;Loyal;Store;Medium Sensitivity;Male;39;72885.32;0;61;39.09;88.56;7;91.92;False
+320;2022;Ankara;Bachelor;Together;Loyal;Store;High Sensitivity;Female;45;26629.16;2;3;64.55;67.7;5;92.24;False
+920;2020;Eskisehir;Master;Married;New;Web;Medium Sensitivity;Female;49;35584.4;0;86;96.92;113.17;7;92.42;True
+825;2023;Istanbul;High School;Married;Loyal;Store;Low Sensitivity;Male;66;38096.85;1;46;105.35;58.19;3;92.82;True
+612;2023;Adana;High School;Single;New;Web;Medium Sensitivity;Female;47;25495.94;0;74;89.83;122.73;7;92.9;False
+599;2023;Ankara;High School;Divorced;New;Store;Medium Sensitivity;Female;32;39097.69;0;34;84.62;64.65;3;92.98;False
+990;2022;Istanbul;Bachelor;Married;New;Web;Low Sensitivity;Male;35;51311.25;0;14;38.13;71.7;9;93.06;False
+651;2019;Istanbul;Bachelor;Married;New;Store;High Sensitivity;Male;55;46301.81;0;33;97.25;40.77;5;93.15;False
+788;2022;Ankara;High School;Widow;Loyal;Web;High Sensitivity;Male;56;56726.2;0;65;77.34;80.47;5;93.18;True
+463;2022;Bursa;Master;Married;New;Store;High Sensitivity;Male;19;69174.78;0;73;110.14;38.76;5;93.43;False
+666;2023;Eskisehir;High School;Married;Loyal;Store;Low Sensitivity;Male;47;49374.45;0;10;57.88;51.08;7;93.43;False
+582;2024;Konya;Bachelor;Married;New;Web;Low Sensitivity;Male;25;30199.51;0;56;144.73;42.4;4;93.48;False
+154;2019;Gaziantep;High School;Married;New;Web;Medium Sensitivity;Female;42;35688.27;0;20;44.57;95.65;5;93.67;False
+801;2022;Izmir;High School;Married;New;Web;Medium Sensitivity;Male;50;48128.61;1;47;105.62;46.18;5;93.79;False
+345;2022;Adana;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;36;27743.73;0;64;168.02;32.06;9;93.84;False
+523;2022;Adana;High School;Divorced;Loyal;Store;Medium Sensitivity;Female;44;37426.19;0;10;57.53;69.65;7;93.89;False
+375;2022;Adana;High School;Married;Loyal;Store;High Sensitivity;Male;38;34895.33;1;23;125.55;19.85;6;94.09;False
+146;2024;Antalya;Bachelor;Divorced;New;Web;Low Sensitivity;Male;28;38939.96;0;54;49.83;123.53;5;94.1;False
+664;2023;Istanbul;Bachelor;Single;New;Store;Medium Sensitivity;Male;18;39457.81;0;56;69.43;105.39;8;94.12;False
+822;2023;Antalya;Master;Married;Loyal;Store;High Sensitivity;Male;50;64646.42;0;15;53.48;40.63;8;94.48;False
+945;2021;Istanbul;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;35;69051.63;1;39;65.25;49.27;11;94.83;False
+189;2023;Antalya;Bachelor;Divorced;Loyal;Store;Low Sensitivity;Male;48;34669.27;0;25;61.16;88.49;7;95.04;False
+16;2019;Eskisehir;Bachelor;Married;New;Web;High Sensitivity;Female;30;41715.64;0;47;68.78;94.85;8;95.17;False
+802;2021;Eskisehir;Master;Single;Loyal;Web;Low Sensitivity;Male;47;42477.19;0;20;107.65;26.37;9;95.69;True
+297;2021;Istanbul;Bachelor;Single;New;Web;Low Sensitivity;Female;51;47894.63;1;44;91.87;60.48;6;95.71;False
+309;2022;Istanbul;High School;Married;New;Web;Medium Sensitivity;Male;27;35219.7;0;94;158.65;66.73;6;95.73;False
+884;2023;Kayseri;High School;Together;Loyal;Web;Medium Sensitivity;Female;36;22214.47;3;25;77.96;91.12;6;95.77;False
+640;2019;Istanbul;Bachelor;Together;Loyal;Web;Medium Sensitivity;Male;38;34776.03;0;30;48.38;108.09;9;95.88;False
+197;2021;Adana;Basic;Together;Loyal;Store;High Sensitivity;Male;36;28659.42;0;59;144.45;52.58;4;95.89;False
+152;2022;Kayseri;Bachelor;Single;Loyal;Web;Low Sensitivity;Male;41;71455.31;0;7;33.89;44.56;7;96.11;False
+709;2024;Eskisehir;Master;Together;New;Web;High Sensitivity;Female;44;38105.02;1;28;98.87;51.25;8;96.25;False
+2;2024;Konya;High School;Married;Loyal;Store;Low Sensitivity;Male;68;24427.54;2;56;46.66;154.09;0;96.35;False
+655;2021;Konya;Basic;Married;Loyal;Web;Medium Sensitivity;Male;34;19050.88;1;36;119.42;67.59;9;96.5;False
+384;2023;Gaziantep;High School;Married;Loyal;Catalog;High Sensitivity;Female;44;32883.4;2;65;88.78;37.28;9;96.64;False
+426;2023;Ankara;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;37;47340.52189707366;1;72;6.55;55.64;12;96.75;False
+793;2023;Ankara;Bachelor;Divorced;New;Web;High Sensitivity;Female;56;26586.01;1;62;72.55;133.42;6;97.35;False
+683;2021;Kayseri;Bachelor;Together;New;Web;Medium Sensitivity;Female;48;34908.48;2;50;146.64;35.18;5;97.93;False
+704;2024;Adana;Basic;Married;Loyal;Store;Medium Sensitivity;Female;38;31361.54;1;51;79.26;109.23;1;98.16;False
+569;2021;Kayseri;Bachelor;Single;Loyal;Web;High Sensitivity;Female;35;19429.5;0;6;68.21;88.63;6;98.21;True
+438;2019;Bursa;Master;Married;Loyal;Catalog;High Sensitivity;Female;33;34646.21;1;50;83.62;26.74;6;98.41;True
+265;2020;Adana;Master;Married;New;Web;Medium Sensitivity;Male;31;42805.16;0;63;78.5;107.84;5;98.93;False
+943;2023;Konya;High School;Married;Loyal;Store;Low Sensitivity;Male;44;55073.46;2;18;60.89;58.6;5;98.98;False
+141;2022;Istanbul;Master;Married;New;Store;High Sensitivity;Male;48;41924.83;1;66;88.37;103.12;4;99.26;False
+587;2024;Ankara;Bachelor;Married;Loyal;Web;High Sensitivity;Female;35;39503.15;0;19;80.77;63.21;11;99.39;False
+913;2021;Konya;Basic;Together;New;Web;Low Sensitivity;Female;52;40304.3;0;66;115.76;78.64;7;99.56;False
+102;2022;Istanbul;Bachelor;Married;New;Catalog;Low Sensitivity;Male;43;49544.21;0;40;36.37;122.16;5;99.63;False
+227;2022;Istanbul;Bachelor;Divorced;New;Store;Medium Sensitivity;Female;40;61104.87;0;40;165.78;63.99;2;99.66;False
+714;2021;Gaziantep;Bachelor;Single;New;Web;Low Sensitivity;Female;40;23857.98;1;21;80.7;89.01;3;99.83;False
+312;2020;Gaziantep;High School;Divorced;Loyal;Web;Medium Sensitivity;Female;34;30340.44;0;3;97.04;43.69;5;99.87;False
+226;2023;Adana;Bachelor;Divorced;New;Web;Medium Sensitivity;Male;37;41369.11;0;94;129.99;94.08;9;99.93;False
+967;2021;Adana;Basic;Married;New;Web;Low Sensitivity;Female;40;28851.71;0;52;123.84;73.25;4;100.28;False
+969;2020;Eskisehir;Phd;Together;New;Web;Medium Sensitivity;Male;27;50141.4;1;31;72.27;71.11;4;100.37;False
+994;2023;Istanbul;Bachelor;Single;New;Store;Low Sensitivity;Female;50;38042.04;0;58;74.22;116.37;3;100.46;False
+895;2023;Istanbul;Master;Married;New;Web;Medium Sensitivity;Female;45;55259.11;1;22;71.48;55.3;5;100.74;False
+877;2021;Eskisehir;Master;Together;New;Store;Medium Sensitivity;Female;47;48634.71;0;40;89.66;66.83;2;100.98;False
+767;2022;Istanbul;Bachelor;Married;New;Web;Medium Sensitivity;Male;30;59519.28;1;61;52.54;111.22;5;101.08;False
+356;2024;Adana;Bachelor;Together;Loyal;Store;Medium Sensitivity;Male;31;36697.84;0;57;141.52;51.33;4;101.23;False
+794;2020;Antalya;High School;Together;Loyal;Store;High Sensitivity;Female;34;28005.87;0;32;84.65;93.68;4;101.29;False
+398;2020;Istanbul;Bachelor;Married;New;Store;Medium Sensitivity;Male;44;48667.89;1;64;80.22;103.05;7;101.33;False
+171;2023;Ankara;Master;Married;New;Store;Medium Sensitivity;Male;43;48272.48;0;42;105.76;54.45;4;101.53;False
+954;2021;Kayseri;High School;Married;Loyal;Web;Low Sensitivity;Female;61;18487.17;0;25;82.45;102.78;5;101.67;False
+830;2021;Izmir;High School;Married;New;Web;High Sensitivity;Female;58;32543.71;0;41;134.64;47.79;5;101.77;False
+772;2021;Ankara;Master;Single;New;Web;Medium Sensitivity;Male;41;59740.82;1;33;57.72;76.53;2;101.83;False
+277;2024;Eskisehir;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;41;19335.76;0;6;103.33;60.63;8;102.05;False
+333;2021;Istanbul;Master;Single;New;Store;Medium Sensitivity;Male;55;52557.57;0;69;95.15;89.3;2;102.09;False
+789;2022;Bursa;Bachelor;Married;New;Store;Medium Sensitivity;Female;40;44038.65;0;66;62.97;130.68;4;102.14;False
+368;2021;Ankara;High School;Single;New;Store;Medium Sensitivity;Male;31;47473.48;0;18;49.91;86.58;3;102.25;False
+1005;2021;Adana;High School;Single;Loyal;Web;High Sensitivity;Female;43;52419.79;0;63;97.86;80.86;6;102.43;False
+83;2021;Adana;High School;Single;Loyal;Web;High Sensitivity;Female;43;52419.79;0;63;97.86;80.86;6;102.43;False
+391;2023;Ankara;High School;Together;Loyal;Store;Medium Sensitivity;Male;51;28488.0;1;51;137.59;63.79;3;102.95;False
+89;2024;Ankara;Bachelor;Together;New;Store;Low Sensitivity;Female;38;38764.55;0;57;100.91;92.08;7;102.96;False
+262;2019;Gaziantep;Bachelor;Divorced;Loyal;Store;Medium Sensitivity;Male;52;45039.83;0;46;86.57;85.6;5;103.13;False
+456;2022;Konya;High School;Married;Loyal;Store;Medium Sensitivity;Female;47;34786.53;0;9;100.12;46.63;6;103.14;False
+181;2021;Konya;Basic;Widow;Loyal;Store;Medium Sensitivity;Male;37;29368.32;1;43;101.5;90.87;9;103.5;False
+997;2022;Istanbul;High School;Married;Loyal;Web;Low Sensitivity;Male;33;42664.76;1;89;204.82;18.43;8;103.52;False
+862;2024;Ankara;Bachelor;Together;New;Store;Medium Sensitivity;Male;30;40551.93;1;49;125.58;57.19;3;103.57;False
+848;2021;Eskisehir;Bachelor;Single;New;Web;Medium Sensitivity;Female;20;77059.77;0;77;115.94;44.47;6;103.67;True
+732;2020;Kayseri;High School;Divorced;New;Store;Medium Sensitivity;Male;49;42862.8;0;50;98.66;82.49;4;103.92;False
+525;2019;Antalya;Bachelor;Married;New;Web;Low Sensitivity;Male;44;42966.27;1;63;175.79;19.59;5;104.03;False
+889;2023;Kayseri;High School;Married;Loyal;Web;Low Sensitivity;Male;52;37204.97;0;39;113.14;64.44;6;104.03;False
+865;2019;Istanbul;Bachelor;Single;New;Web;Medium Sensitivity;Male;34;30945.55;1;14;60.07;99.41;4;104.07;False
+1;2024;Kayseri;Master;Married;New;Store;Medium Sensitivity;Male;68;31669.3;1;22;160.12;8.14;4;104.68;False
+652;2023;Istanbul;High School;Single;Loyal;Web;Low Sensitivity;Female;62;29356.39;0;69;141.66;81.26;6;104.69;False
+964;2022;Antalya;Bachelor;Married;New;Web;Low Sensitivity;Female;34;23255.97;0;28;131.12;56.14;10;104.8;False
+280;2023;Ankara;Basic;Married;Loyal;Store;Medium Sensitivity;Female;65;26868.74;0;3;107.47;47.34;3;104.84;False
+114;2024;Istanbul;Bachelor;Together;Loyal;Web;Medium Sensitivity;Female;49;47734.85;0;45;70.16;100.63;8;105.12;False
+134;2020;Izmir;Phd;Together;New;Store;Medium Sensitivity;Female;42;55500.09;0;19;99.06;32.11;4;105.14;False
+219;2024;Adana;High School;Married;Loyal;Store;High Sensitivity;Male;18;32674.9;1;6;38.06;112.55;3;105.38;False
+37;2021;Adana;High School;Single;New;Store;High Sensitivity;Female;40;21443.63;0;17;91.03;88.18;1;105.52;True
+603;2019;Kayseri;High School;Married;Loyal;Web;Low Sensitivity;Male;46;36192.88;0;30;63.2;109.26;11;105.81;False
+403;2024;Eskisehir;Basic;Together;Loyal;Web;High Sensitivity;Male;45;35621.2;0;75;129.33;94.09;10;106.38;False
+933;2022;Gaziantep;Bachelor;Married;Loyal;Store;High Sensitivity;Female;61;65991.1;1;13;57.08;54.71;8;106.48;False
+157;2021;Gaziantep;Bachelor;Married;New;Catalog;Medium Sensitivity;Female;63;42989.41;0;20;23.48;56.84;0;106.57;False
+454;2019;Ankara;Basic;Married;Loyal;Store;Low Sensitivity;Female;41;25387.66;0;16;108.63;65.75;4;106.62;True
+159;2021;Gaziantep;Master;Married;New;Store;Low Sensitivity;Male;55;24773.37;0;31;100.06;91.68;2;106.68;False
+645;2022;Antalya;Bachelor;Married;Loyal;Web;High Sensitivity;Male;34;38341.54;0;11;39.88;110.76;5;106.93;False
+874;2023;Gaziantep;Bachelor;Divorced;Loyal;Web;Medium Sensitivity;Male;50;51486.29;0;18;30.21;109.1;7;107.01;True
+576;2019;Izmir;High School;Married;Loyal;Store;Medium Sensitivity;Female;26;37775.84;1;28;102.95;67.54;7;107.19;False
+585;2022;Bursa;Phd;Married;Loyal;Store;Medium Sensitivity;Male;53;47340.52189707366;2;96;106.86;36.44;3;107.19;False
+682;2022;Antalya;High School;Divorced;Loyal;Web;Medium Sensitivity;Male;35;30891.35;0;1;44.08;107.46;9;107.46;False
+546;2023;Istanbul;Bachelor;Together;Loyal;Web;Medium Sensitivity;Male;32;35549.29;1;22;85.51;82.81;8;107.82;False
+811;2020;Ankara;Bachelor;Widow;Loyal;Store;Low Sensitivity;Female;72;74971.04;1;34;61.08;63.45;6;108.07;False
+509;2023;Bursa;Bachelor;Married;New;Web;Medium Sensitivity;Female;34;53637.01;0;57;89.58;91.55;5;108.33;False
+605;2020;Kayseri;High School;Married;Loyal;Store;Low Sensitivity;Female;40;51570.24;0;80;91.53;117.78;3;108.38;False
+692;2024;Bursa;Bachelor;Single;New;Store;High Sensitivity;Female;33;44458.16;0;49;146.15;39.91;5;108.5;False
+864;2022;Istanbul;High School;Married;Loyal;Store;High Sensitivity;Female;46;38912.71;1;36;123.22;56.77;6;108.52;False
+222;2023;Kayseri;Master;Married;Loyal;Store;Medium Sensitivity;Male;59;52306.94;1;69;130.33;66.36;2;108.63;False
+649;2024;Eskisehir;Master;Divorced;Loyal;Store;Medium Sensitivity;Female;20;36124.42;0;19;119.09;46.78;6;108.73;False
+278;2024;Izmir;High School;Married;New;Web;High Sensitivity;Male;46;41252.61;0;44;124.91;61.04;5;108.87;False
+163;2023;Istanbul;High School;Married;Loyal;Web;Medium Sensitivity;Female;44;40881.15;0;32;83.84;89.61;6;108.9;False
+965;2019;Kayseri;Bachelor;Together;Loyal;Store;Low Sensitivity;Male;25;39261.71;0;20;82.4;80.35;3;108.92;False
+92;2022;Adana;Master;Widow;Loyal;Store;Low Sensitivity;Male;40;61492.45;0;40;112.72;39.73;4;109.04;False
+117;2022;Bursa;Bachelor;Together;New;Store;Low Sensitivity;Male;23;32474.91;0;53;145.92;62.98;7;109.07;False
+621;2022;Kayseri;Master;Together;Loyal;Web;Medium Sensitivity;Female;24;56786.21;0;6;26.46;96.05;8;109.21;False
+215;2022;Kayseri;Bachelor;Single;New;Catalog;Medium Sensitivity;Female;23;41239.85;0;33;36.82;65.52;1;109.48;False
+103;2019;Ankara;Master;Married;Loyal;Web;Medium Sensitivity;Female;43;74233.39;1;39;101.47;32.94;9;109.91;False
+62;2023;Gaziantep;Basic;Married;New;Store;Low Sensitivity;Male;36;29108.6;0;30;90.22;100.21;4;110.02;False
+691;2022;Antalya;Master;Married;Loyal;Web;Low Sensitivity;Female;35;67249.54;1;25;38.72;90.85;8;110.06;True
+337;2023;Izmir;Bachelor;Married;New;Catalog;Medium Sensitivity;Male;46;42063.37;1;30;43.29;55.73;7;110.11;False
+656;2023;Gaziantep;High School;Divorced;Loyal;Web;Medium Sensitivity;Female;55;28962.14;0;25;165.6;20.03;6;110.27;False
+909;2021;Ankara;Bachelor;Married;New;Web;High Sensitivity;Female;56;30432.31;0;85;135.63;113.69;8;110.47;False
+317;2019;Istanbul;Bachelor;Widow;New;Store;High Sensitivity;Male;41;48353.65;0;24;96.84;59.88;1;110.48;False
+275;2022;Istanbul;High School;Married;New;Store;Medium Sensitivity;Male;68;31539.3;1;46;93.34;112.05;7;110.6;False
+777;2024;Kayseri;Bachelor;Married;New;Store;Low Sensitivity;Male;41;37076.23;0;21;96.53;74.14;5;110.93;False
+445;2023;Istanbul;Master;Together;Loyal;Store;Medium Sensitivity;Female;41;77220.41;0;70;43.95;121.87;4;110.98;False
+676;2023;Adana;Bachelor;Married;New;Web;High Sensitivity;Female;18;33188.91;0;52;152.9;57.39;6;111.01;False
+992;2021;Kayseri;High School;Married;Loyal;Store;High Sensitivity;Male;50;17765.0;1;24;154.73;47.81;6;111.21;False
+955;2021;Istanbul;Master;Single;Loyal;Web;Medium Sensitivity;Male;36;93148.02;1;40;75.67;131.89;5;111.28;False
+381;2020;Konya;Bachelor;Married;New;Web;Medium Sensitivity;Male;51;42435.3;1;40;117.44;67.28;7;111.54;False
+76;2021;Konya;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;50;34452.47;0;1;75.91;78.1;9;111.67;False
+740;2020;Izmir;High School;Single;Loyal;Web;Medium Sensitivity;Male;49;25532.56;0;41;113.34;97.5;6;111.79;True
+267;2022;Ankara;Bachelor;Single;Loyal;Web;High Sensitivity;Male;38;61599.47;0;44;123.66;38.27;9;111.94;True
+694;2024;Gaziantep;Bachelor;Divorced;New;Web;Low Sensitivity;Female;45;39165.36;0;41;124.13;67.39;3;112.07;False
+306;2023;Ankara;High School;Married;New;Web;Medium Sensitivity;Female;41;22714.82;0;42;105.52;111.18;7;112.16;False
+72;2022;Eskisehir;Master;Married;New;Catalog;High Sensitivity;Female;44;21656.84;0;51;32.92;122.48;4;112.2;False
+139;2020;Konya;Bachelor;Married;Loyal;Store;Low Sensitivity;Female;26;46794.26;0;47;83.14;104.3;5;112.33;False
+85;2020;Bursa;Master;Single;Loyal;Store;Low Sensitivity;Female;20;41033.01;0;45;173.07;20.72;5;112.41;False
+814;2022;Izmir;Bachelor;Together;Loyal;Web;Medium Sensitivity;Male;50;47003.82;0;17;68.85;85.98;7;112.56;True
+185;2022;Bursa;Bachelor;Together;Loyal;Web;Low Sensitivity;Female;41;45609.41;0;9;84.97;63.42;7;112.7;False
+978;2024;Istanbul;Bachelor;Together;New;Store;Medium Sensitivity;Male;34;44372.3;0;49;120.47;73.81;3;112.95;False
+699;2023;Bursa;Bachelor;Together;Loyal;Web;Low Sensitivity;Female;18;55512.23;0;51;132.44;48.38;8;113.26;False
+305;2021;Istanbul;Bachelor;Single;New;Web;High Sensitivity;Male;45;65123.5;0;74;94.7;97.49;6;113.4;False
+890;2020;Kayseri;Phd;Single;New;Store;Low Sensitivity;Female;45;56037.2;0;32;111.72;47.93;5;113.44;False
+165;2023;Kayseri;Basic;Married;New;Store;Medium Sensitivity;Female;47;22370.71;0;30;86.35;120.56;4;113.7;False
+211;2023;Istanbul;Bachelor;Married;New;Store;High Sensitivity;Female;32;32979.05;1;42;64.1;140.55;3;113.74;False
+824;2021;Bursa;Bachelor;Divorced;New;Store;Medium Sensitivity;Male;48;44364.99;0;19;127.81;35.27;3;113.79;False
+928;2022;Bursa;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;47;41105.04;0;44;94.58;100.65;8;113.86;False
+879;2022;Adana;High School;Single;New;Store;Low Sensitivity;Female;33;44946.25;0;44;112.85;77.03;6;113.99;False
+116;2022;Eskisehir;Bachelor;Together;New;Web;Medium Sensitivity;Female;47;28235.16;3;44;117.26;97.31;5;114.2;False
+961;2020;Antalya;Master;Married;New;Store;Medium Sensitivity;Female;39;52179.22;1;53;71.92;117.84;4;114.31;False
+424;2020;Ankara;Bachelor;Together;New;Web;Medium Sensitivity;Male;29;62939.54;1;54;40.03;135.52;6;114.5;False
+796;2023;Antalya;Master;Married;Loyal;Web;Medium Sensitivity;Female;27;54964.76;1;2;47.79;83.23;6;114.83;True
+399;2022;Istanbul;Bachelor;Married;New;Store;Medium Sensitivity;Male;52;53319.84;3;38;74.41;98.3;3;114.85;True
+853;2024;Izmir;Bachelor;Divorced;New;Catalog;Low Sensitivity;Male;40;47087.42;0;50;12.92;109.3;5;114.89;False
+566;2024;Istanbul;High School;Married;Loyal;Web;Low Sensitivity;Male;54;41770.81;1;19;110.5;58.91;9;115.19;False
+485;2020;Bursa;High School;Together;New;Store;Medium Sensitivity;Male;33;45947.82;2;40;134.71;125.74;3;115.21;False
+701;2019;Istanbul;Master;Widow;Loyal;Store;Medium Sensitivity;Male;43;47340.52189707366;0;84;89.45;72.62;9;115.28;False
+357;2023;Bursa;High School;Single;Loyal;Web;Medium Sensitivity;Female;36;42179.82;0;24;109.26;65.23;6;115.31;False
+662;2024;Eskisehir;Basic;Married;Loyal;Store;Low Sensitivity;Female;39;24089.39;0;61;130.07;111.25;4;115.4;False
+991;2022;Kayseri;Bachelor;Married;New;Store;Low Sensitivity;Female;29;28064.29;0;41;205.46;8.28;8;115.41;False
+722;2021;Gaziantep;Master;Married;Loyal;Store;Low Sensitivity;Male;45;39503.98;0;49;86.37;119.58;4;115.48;False
+190;2019;Izmir;High School;Single;Loyal;Web;Medium Sensitivity;Male;40;36251.44;0;15;103.01;71.41;11;115.93;False
+111;2020;Kayseri;High School;Divorced;Loyal;Store;Medium Sensitivity;Female;69;19057.26;0;25;128.53;81.84;5;115.95;False
+929;2022;Kayseri;Bachelor;Married;Loyal;Web;High Sensitivity;Male;42;52989.73;0;32;81.03;87.92;4;116.11;False
+684;2021;Bursa;High School;Married;New;Web;High Sensitivity;Female;26;36762.52;2;23;24.14;158.6;6;116.12;False
+339;2019;Konya;High School;Married;Loyal;Web;Low Sensitivity;Male;23;47498.55;1;10;136.97;16.09;7;116.18;False
+579;2022;Gaziantep;High School;Single;New;Web;Medium Sensitivity;Female;32;21850.53;0;46;128.39;101.69;7;116.42;False
+195;2024;Eskisehir;High School;Divorced;New;Store;Medium Sensitivity;Female;37;42338.51;0;56;92.99;118.22;2;116.44;False
+27;2019;Konya;Bachelor;Single;Loyal;Store;Medium Sensitivity;Male;44;51002.4;0;17;88.06;68.23;5;116.56;True
+479;2022;Antalya;Master;Divorced;Loyal;Web;Medium Sensitivity;Male;34;63648.22;0;28;114.87;35.28;4;116.7;False
+414;2019;Gaziantep;High School;Together;Loyal;Store;Low Sensitivity;Female;37;18406.75;1;35;186.89;36.74;6;116.72;True
+352;2021;Ankara;Bachelor;Divorced;Loyal;Store;Medium Sensitivity;Male;55;45766.66;1;30;126.93;51.54;2;116.77;True
+346;2024;Gaziantep;Bachelor;Single;Loyal;Store;Low Sensitivity;Male;51;48219.69;0;7;133.46;16.5;4;116.85;False
+385;2020;Eskisehir;High School;Divorced;New;Store;Low Sensitivity;Female;18;52299.9;0;42;60.36;121.9;4;116.88;False
+770;2023;Izmir;High School;Widow;New;Web;Medium Sensitivity;Male;56;32034.73;0;65;139.9;96.96;5;116.9;False
+10;2019;Ankara;High School;Married;Loyal;Store;Medium Sensitivity;Male;59;38544.13;3;37;64.23;133.12;2;117.18;False
+845;2022;Ankara;Bachelor;Together;Loyal;Store;Low Sensitivity;Male;47;65811.11;0;18;54.08;82.9;6;117.19;True
+347;2021;Konya;Master;Married;Loyal;Store;Medium Sensitivity;Female;33;45428.87;0;35;34.48;151.21;5;117.47;False
+332;2020;Istanbul;Bachelor;Single;Loyal;Web;Low Sensitivity;Female;39;77142.69;0;51;82.21;75.04;9;117.6;False
+260;2024;Bursa;Basic;Divorced;New;Catalog;High Sensitivity;Male;37;19348.92;0;20;61.76;73.32;0;117.77;False
+958;2023;Izmir;Master;Together;Loyal;Store;High Sensitivity;Male;36;37359.17;1;57;139.56;82.48;2;117.81;False
+281;2020;Antalya;High School;Together;Loyal;Store;High Sensitivity;Male;48;34352.87;1;67;194.94;42.41;9;117.82;False
+421;2022;Antalya;Bachelor;Together;Loyal;Web;Medium Sensitivity;Male;59;36644.37;0;26;70.76;118.72;5;117.93;False
+160;2024;Ankara;Bachelor;Single;Loyal;Web;High Sensitivity;Female;44;23441.87;0;28;115.65;95.27;8;117.96;False
+47;2023;Ankara;Master;Single;New;Store;Medium Sensitivity;Female;26;64221.01;0;50;141.02;34.93;6;118.15;False
+513;2022;Ankara;High School;Single;New;Store;Medium Sensitivity;Male;30;66696.78;2;37;79.68;78.48;5;118.15;False
+607;2020;Istanbul;Bachelor;Married;New;Store;Low Sensitivity;Female;34;52943.02;1;39;55.94;124.41;4;118.15;False
+167;2021;Adana;Bachelor;Single;New;Web;Low Sensitivity;Male;38;30270.17;0;35;162.49;47.68;5;118.81;False
+109;2020;Izmir;High School;Divorced;Loyal;Store;High Sensitivity;Female;31;56613.86;0;23;67.96;91.12;8;118.99;True
+316;2021;Istanbul;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;45;46013.83;0;11;115.11;46.4;8;119.04;False
+863;2024;Bursa;Master;Married;Loyal;Web;Medium Sensitivity;Female;52;47470.54;0;24;112.64;61.08;6;119.12;True
+635;2023;Antalya;Bachelor;Married;New;Web;Medium Sensitivity;Female;42;30057.81;1;26;135.99;65.25;7;119.13;False
+654;2022;Gaziantep;High School;Married;Loyal;Web;High Sensitivity;Male;18;38910.69;0;52;161.61;55.3;7;119.23;False
+591;2022;Bursa;Bachelor;Together;Loyal;Web;Low Sensitivity;Male;45;37285.3;1;0;103.82;58.74;8;119.24;False
+397;2023;Bursa;Basic;Single;Loyal;Web;High Sensitivity;Male;33;46857.76;1;27;85.51;92.65;9;119.27;True
+250;2023;Gaziantep;Master;Married;New;Web;Medium Sensitivity;Female;45;39529.38;1;30;87.63;104.46;6;119.27;False
+571;2023;Gaziantep;Bachelor;Single;Loyal;Catalog;Low Sensitivity;Female;39;33805.36;0;40;84.7;136.46;3;119.68;True
+124;2024;Antalya;Bachelor;Married;Loyal;Store;Medium Sensitivity;Male;26;43509.59;0;58;195.2;22.49;3;119.74;False
+51;2021;Gaziantep;High School;Together;Loyal;Web;Medium Sensitivity;Male;45;51700.62;0;51;104.01;94.35;5;119.86;False
+477;2023;Izmir;High School;Single;Loyal;Store;Low Sensitivity;Male;37;31888.32;0;0;93.1;78.53;5;119.91;False
+49;2021;Antalya;Master;Married;Loyal;Store;Medium Sensitivity;Female;28;44692.82;0;30;126.4;59.52;7;120.01;False
+0;2023;Istanbul;Master;Together;Loyal;Store;Low Sensitivity;Male;40;83685.13;0;61;128.3;35.48;9;120.43;False
+739;2021;Kayseri;Bachelor;Divorced;Loyal;Web;Medium Sensitivity;Male;55;46842.37;1;11;101.06;62.36;5;120.75;False
+602;2024;Kayseri;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;52;32995.09;1;51;130.9;96.32;12;120.77;False
+364;2022;Istanbul;High School;Single;New;Store;Medium Sensitivity;Male;32;59040.34;1;37;100.06;74.17;6;120.86;False
+776;2020;Konya;Bachelor;Married;New;Web;Low Sensitivity;Female;43;37189.66;0;18;95.51;90.02;3;120.99;False
+673;2021;Eskisehir;Bachelor;Single;New;Web;High Sensitivity;Female;44;59120.98;1;20;89.28;66.98;5;121.24;False
+66;2023;Ankara;Master;Married;Loyal;Store;High Sensitivity;Female;45;39367.83;0;61;121.21;108.59;6;121.28;False
+273;2022;Adana;High School;Single;Loyal;Web;Low Sensitivity;Female;24;29862.88;0;20;125.18;73.99;10;121.43;False
+749;2019;Istanbul;High School;Married;New;Web;Medium Sensitivity;Female;54;21023.27;1;20;81.19;130.98;10;121.51;False
+698;2022;Istanbul;High School;Single;New;Web;Low Sensitivity;Female;49;69400.84;0;35;45.03;113.94;9;121.95;False
+169;2021;Ankara;High School;Married;New;Store;Medium Sensitivity;Female;41;27546.88;0;42;130.26;97.26;2;121.97;False
+5;2021;Istanbul;Bachelor;Single;New;Web;Low Sensitivity;Female;48;41665.86;0;64;49.26;182.13;5;122.2;False
+798;2024;Konya;High School;Together;New;Catalog;Medium Sensitivity;Female;33;22956.23;0;56;92.77;84.43;1;122.22;False
+372;2020;Ankara;High School;Married;New;Store;Medium Sensitivity;Female;36;24260.8;1;33;75.74;147.52;3;122.4;False
+328;2024;Bursa;High School;Married;New;Web;Medium Sensitivity;Male;57;33788.49;0;10;94.06;90.63;3;122.61;False
+708;2024;Kayseri;Bachelor;Single;Loyal;Web;Medium Sensitivity;Female;35;49452.8;0;29;39.16;143.5;7;122.63;True
+838;2024;Bursa;High School;Married;New;Web;High Sensitivity;Male;18;30440.58;1;54;166.01;72.01;6;122.86;False
+258;2019;Bursa;Master;Married;Loyal;Store;Medium Sensitivity;Female;35;57625.77;0;15;114.87;41.78;4;123.26;True
+976;2023;Antalya;Bachelor;Married;New;Store;Low Sensitivity;Female;39;74802.8;0;29;93.54;53.73;4;123.44;False
+229;2022;Antalya;Bachelor;Together;New;Web;Low Sensitivity;Male;39;62089.19;1;67;71.2;136.01;6;123.44;True
+370;2019;Izmir;Bachelor;Married;Loyal;Web;High Sensitivity;Female;35;27401.56;0;10;148.34;47.43;7;123.59;True
+540;2023;Gaziantep;Phd;Divorced;New;Catalog;Low Sensitivity;Female;44;37515.12;0;78;147.79;35.0;7;123.75;False
+340;2024;Adana;Master;Single;Loyal;Store;High Sensitivity;Male;31;38055.39;0;74;143.27;107.65;7;124.05;False
+831;2022;Bursa;High School;Married;New;Store;Medium Sensitivity;Male;44;60288.0;1;58;133.62;67.62;1;124.11;True
+458;2022;Ankara;Bachelor;Married;Loyal;Store;Medium Sensitivity;Male;66;43021.58;0;29;132.05;63.2;1;124.4;False
+13;2024;Eskisehir;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;42;56279.38;1;26;88.93;83.99;4;124.53;True
+885;2021;Ankara;High School;Married;Loyal;Web;Low Sensitivity;Male;42;32902.01;0;8;157.92;29.43;11;124.56;True
+484;2022;Antalya;High School;Divorced;New;Store;Medium Sensitivity;Female;54;35686.56;0;24;144.31;56.65;3;124.68;False
+186;2022;Istanbul;Bachelor;Married;Loyal;Catalog;Medium Sensitivity;Female;37;56720.21;0;73;99.54;51.62;8;124.71;False
+335;2023;Ankara;High School;Married;New;Web;Medium Sensitivity;Female;36;47340.52189707366;1;68;117.1;36.14;3;124.86;False
+616;2023;Izmir;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;46;40140.54;1;27;126.33;71.98;9;124.98;False
+930;2022;Istanbul;High School;Single;New;Catalog;High Sensitivity;Female;31;55210.21;0;94;102.36;74.44;5;125.01;False
+77;2023;Konya;Master;Single;Loyal;Web;Medium Sensitivity;Female;58;45817.27;1;97;188.43;78.08;6;125.03;False
+988;2019;Gaziantep;Bachelor;Married;Loyal;Web;High Sensitivity;Female;45;36000.21;1;38;180.95;35.94;7;125.29;False
+985;2020;Istanbul;Bachelor;Divorced;New;Store;High Sensitivity;Female;66;78999.59;1;35;68.81;82.53;3;125.44;False
+543;2022;Istanbul;Master;Single;New;Web;Medium Sensitivity;Male;26;47340.52189707366;0;18;29.91;81.03;3;125.9;False
+50;2023;Gaziantep;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;28;24689.14;0;40;190.22;46.48;7;125.94;False
+93;2020;Istanbul;Master;Together;New;Web;Low Sensitivity;Male;28;33067.49;0;24;136.26;70.85;6;125.96;False
+946;2022;Ankara;Bachelor;Together;Loyal;Web;Medium Sensitivity;Male;43;45771.44;1;23;161.2;26.97;5;126.31;False
+245;2022;Izmir;Phd;Married;New;Web;High Sensitivity;Female;45;53641.15;1;66;181.1;43.17;10;126.66;False
+570;2024;Gaziantep;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;30;51953.57;0;9;100.66;63.98;5;126.71;False
+322;2019;Ankara;Master;Single;New;Store;Low Sensitivity;Female;33;78947.85;0;37;144.4;11.59;5;126.75;False
+138;2022;Antalya;Master;Single;Loyal;Web;Low Sensitivity;Female;49;30789.11;0;37;206.88;19.59;8;126.99;False
+361;2024;Antalya;High School;Divorced;Loyal;Store;Low Sensitivity;Male;35;34853.72;1;51;134.2;101.7;6;127.03;False
+380;2022;Istanbul;Bachelor;Single;Loyal;Store;Medium Sensitivity;Male;39;30023.63;1;2;66.42;123.67;3;127.37;False
+56;2020;Konya;Bachelor;Divorced;New;Store;Medium Sensitivity;Female;51;47058.18;0;30;134.64;61.29;3;127.41;False
+551;2020;Kayseri;High School;Married;New;Web;Medium Sensitivity;Female;52;51309.76;1;65;175.03;53.07;3;127.5;False
+956;2022;Ankara;High School;Married;New;Store;Low Sensitivity;Female;21;59393.2;0;64;170.4;44.86;2;127.51;False
+95;2021;Antalya;Bachelor;Single;New;Web;High Sensitivity;Male;44;52883.96;0;51;117.51;93.16;7;127.58;False
+498;2023;Izmir;Master;Single;Loyal;Web;Low Sensitivity;Male;25;79003.8;1;86;67.77;143.67;10;127.9;False
+804;2024;Izmir;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;50;29266.26;0;34;148.01;79.76;8;128.29;False
+628;2019;Gaziantep;Bachelor;Married;New;Web;Low Sensitivity;Male;33;57918.36;1;25;49.94;126.49;5;128.37;False
+677;2022;Istanbul;High School;Married;New;Web;High Sensitivity;Male;45;44484.95;0;27;137.51;60.8;6;128.46;False
+755;2021;Bursa;Bachelor;Divorced;Loyal;Store;Low Sensitivity;Female;35;53488.88;0;49;144.21;65.03;2;128.47;False
+288;2022;Kayseri;Master;Single;Loyal;Web;Medium Sensitivity;Female;25;56152.21;0;16;140.18;29.51;7;128.65;True
+846;2024;Kayseri;Bachelor;Single;New;Store;High Sensitivity;Female;23;62541.65;0;62;117.72;93.0;7;128.73;False
+394;2021;Bursa;Bachelor;Married;New;Catalog;High Sensitivity;Female;53;52878.13;1;76;95.27;72.73;3;129.1;False
+907;2023;Eskisehir;Bachelor;Married;New;Store;High Sensitivity;Male;52;42575.92;1;38;115.97;99.03;3;129.51;False
+902;2020;Bursa;Bachelor;Single;New;Store;Medium Sensitivity;Female;21;52692.6;0;48;59.72;151.93;10;129.76;False
+715;2019;Konya;Master;Married;Loyal;Web;Medium Sensitivity;Female;28;46777.8;0;55;141.3;87.04;9;130.01;False
+259;2020;Izmir;Master;Married;New;Web;High Sensitivity;Male;52;47704.18;0;66;146.15;92.91;6;130.05;False
+393;2022;Adana;Bachelor;Widow;Loyal;Web;Medium Sensitivity;Male;57;51271.63;0;2;89.34;75.74;7;130.61;False
+989;2023;Istanbul;High School;Married;Loyal;Store;Low Sensitivity;Male;44;19334.85;2;3;124.19;88.72;3;130.77;False
+248;2021;Konya;Master;Single;Loyal;Store;Low Sensitivity;Female;34;61104.9;0;35;79.37;107.96;2;130.92;False
+765;2023;Istanbul;Bachelor;Together;Loyal;Web;Medium Sensitivity;Male;33;62594.96;0;79;109.78;123.55;7;131.01;True
+175;2023;Izmir;Bachelor;Single;Loyal;Store;Medium Sensitivity;Male;36;26902.91;0;61;165.29;100.52;7;131.12;False
+453;2019;Eskisehir;Phd;Together;Loyal;Web;Medium Sensitivity;Male;32;30016.24;1;24;170.19;50.9;7;131.21;False
+559;2020;Kayseri;Master;Divorced;Loyal;Store;High Sensitivity;Male;56;90647.19;1;96;151.82;59.89;4;131.36;False
+40;2020;Gaziantep;High School;Married;New;Web;High Sensitivity;Female;41;29868.41;0;38;151.27;85.74;5;131.45;False
+436;2020;Ankara;Phd;Together;New;Web;Medium Sensitivity;Female;41;69464.44;0;37;76.8;101.58;6;131.48;False
+135;2024;Izmir;High School;Together;New;Catalog;Medium Sensitivity;Female;50;29722.97;0;32;68.95;89.26;5;131.59;False
+3;2022;Istanbul;Basic;Married;Loyal;Store;Medium Sensitivity;Male;39;28765.51;2;27;207.32;19.65;8;131.65;False
+48;2023;Antalya;Basic;Together;Loyal;Store;High Sensitivity;Male;31;14901.77;0;15;119.83;114.4;6;131.75;False
+844;2022;Eskisehir;Master;Single;Loyal;Web;Medium Sensitivity;Female;40;37947.05;0;20;152.92;53.31;6;131.78;False
+653;2022;Ankara;Bachelor;Together;Loyal;Web;Medium Sensitivity;Male;29;55602.57;1;18;94.9;83.55;6;131.83;False
+88;2023;Istanbul;Master;Married;Loyal;Store;Medium Sensitivity;Female;41;59680.1;2;41;46.07;152.12;5;132.15;False
+59;2024;Konya;Master;Single;Loyal;Store;Medium Sensitivity;Male;40;60330.73;1;15;53.75;116.33;9;132.81;False
+212;2024;Adana;Basic;Together;Loyal;Web;Low Sensitivity;Male;57;22485.63;3;27;94.4;144.14;5;132.99;False
+948;2023;Bursa;Bachelor;Divorced;Loyal;Web;Low Sensitivity;Female;31;39107.73;1;45;102.18;131.97;12;133.07;False
+6;2020;Adana;Bachelor;Married;New;Store;Low Sensitivity;Female;62;30335.22;1;32;173.24;59.8;1;133.24;False
+608;2019;Konya;Bachelor;Married;New;Web;High Sensitivity;Female;25;78061.64;1;21;95.38;56.95;3;133.63;False
+897;2021;Bursa;Master;Single;Loyal;Store;Medium Sensitivity;Female;26;37350.94;0;3;156.7;35.29;4;133.68;False
+526;2019;Antalya;High School;Married;New;Catalog;High Sensitivity;Male;30;22175.49;0;33;64.77;109.8;4;133.95;False
+412;2023;Istanbul;High School;Together;New;Store;High Sensitivity;Male;36;31425.29;0;28;138.53;89.89;5;133.97;True
+821;2023;Istanbul;Bachelor;Married;New;Store;Medium Sensitivity;Female;26;47340.52189707366;2;40;77.16;133.46;3;134.84;False
+736;2020;Kayseri;Master;Married;Loyal;Web;Low Sensitivity;Female;51;51109.68;0;55;133.5;97.7;6;135.05;True
+188;2024;Ankara;Bachelor;Single;Loyal;Web;Low Sensitivity;Male;27;50215.8;0;10;102.57;80.94;7;135.1;False
+1009;2021;Kayseri;High School;Married;Loyal;Web;Medium Sensitivity;Male;18;24611.72;0;62;261.48;16.06;11;135.14;False
+201;2019;Istanbul;Bachelor;Single;Loyal;Store;Medium Sensitivity;Female;46;50610.16;0;19;130.92;61.9;2;135.14;False
+661;2020;Izmir;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;49;58087.04;1;21;46.71;137.46;13;135.16;False
+548;2022;Izmir;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;29;44873.08;0;32;134.19;81.49;3;135.32;False
+829;2023;Istanbul;High School;Married;Loyal;Store;High Sensitivity;Female;39;30786.07;0;56;165.75;96.64;6;135.34;False
+373;2023;Istanbul;High School;Married;New;Web;Low Sensitivity;Female;38;28294.21;0;28;158.3;77.29;9;135.41;False
+663;2024;Istanbul;Bachelor;Together;Loyal;Web;Low Sensitivity;Female;44;36466.24;0;0;151.15;42.24;5;135.54;False
+923;2020;Bursa;Phd;Together;Loyal;Store;Medium Sensitivity;Male;47;58732.81;1;54;92.07;127.97;3;135.61;True
+534;2021;Antalya;High School;Together;New;Web;Medium Sensitivity;Male;26;34994.77;0;14;121.47;90.27;7;136.05;False
+563;2020;Gaziantep;Bachelor;Married;Loyal;Web;High Sensitivity;Female;54;60636.58;1;3;140.5;22.48;7;136.35;False
+94;2020;Bursa;High School;Married;Loyal;Catalog;Low Sensitivity;Male;54;52886.66;0;40;122.65;19.24;5;136.35;False
+896;2021;Antalya;Bachelor;Together;New;Web;High Sensitivity;Female;30;54649.99;0;62;101.17;135.36;4;136.61;False
+648;2022;Izmir;Master;Single;Loyal;Store;High Sensitivity;Female;39;54553.57;0;47;130.65;89.75;5;136.66;False
+496;2019;Kayseri;Bachelor;Together;Loyal;Web;Medium Sensitivity;Female;41;47352.7;2;16;155.81;41.34;7;136.71;False
+225;2022;Izmir;Master;Together;New;Store;High Sensitivity;Male;49;49129.22;1;32;86.07;126.72;2;137.14;False
+932;2021;Izmir;High School;Divorced;Loyal;Web;High Sensitivity;Male;32;41463.84;0;15;101.04;104.62;8;137.28;True
+98;2023;Konya;High School;Single;New;Store;High Sensitivity;Male;40;26263.29;0;29;153.79;89.26;5;137.29;False
+379;2022;Adana;Master;Married;Loyal;Store;Low Sensitivity;Male;53;63432.53;0;29;58.59;130.76;4;137.49;False
+834;2021;Antalya;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;27;67579.35;0;4;125.18;31.47;4;137.82;False
+541;2019;Bursa;Bachelor;Single;New;Web;High Sensitivity;Female;30;81910.15;0;65;120.86;81.54;4;137.85;False
+213;2023;Ankara;Bachelor;Single;New;Store;Medium Sensitivity;Female;18;55672.05;0;75;129.29;123.12;4;138.36;False
+868;2019;Ankara;Bachelor;Married;Loyal;Store;Low Sensitivity;Female;43;82208.37;0;61;68.59;130.78;6;138.82;False
+430;2019;Istanbul;High School;Together;Loyal;Store;Medium Sensitivity;Male;25;25035.85;0;47;168.63;98.71;7;138.87;False
+618;2023;Gaziantep;Basic;Single;Loyal;Web;Low Sensitivity;Female;59;35709.33;1;12;45.17;169.14;9;139.24;False
+270;2022;Izmir;Master;Together;New;Catalog;Low Sensitivity;Female;48;58793.5;2;74;103.41;72.66;4;139.47;False
+218;2020;Kayseri;Master;Married;New;Web;High Sensitivity;Male;46;75776.45;0;30;146.19;29.93;6;139.49;False
+891;2024;Kayseri;Bachelor;Single;New;Web;Medium Sensitivity;Female;60;61322.6;0;43;144.86;66.5;8;139.51;False
+474;2022;Istanbul;Bachelor;Married;Loyal;Store;Medium Sensitivity;Male;26;43241.73;0;53;114.41;134.51;8;139.7;False
+731;2022;Kayseri;Bachelor;Single;Loyal;Catalog;Low Sensitivity;Female;53;28281.98;0;37;126.28;54.69;3;139.96;False
+324;2022;Istanbul;Bachelor;Married;New;Store;Low Sensitivity;Female;38;30655.23;1;55;140.08;130.15;8;140.15;False
+161;2023;Istanbul;High School;Married;Loyal;Catalog;Medium Sensitivity;Male;29;40483.84;0;21;56.58;90.22;5;140.53;False
+465;2024;Adana;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;47;40296.63;0;1;168.77;29.74;5;140.82;False
+681;2024;Istanbul;Basic;Single;New;Store;Medium Sensitivity;Male;50;42978.41;0;19;149.18;65.35;6;140.97;False
+1008;2022;Ankara;High School;Widow;Loyal;Store;High Sensitivity;Female;45;38224.18;0;13;70.62;144.45;5;141.07;True
+735;2022;Ankara;High School;Widow;Loyal;Store;High Sensitivity;Female;45;38224.18;0;13;70.62;144.45;5;141.07;True
+977;2021;Izmir;Bachelor;Divorced;Loyal;Web;Low Sensitivity;Female;38;52689.63;0;49;123.25;110.34;6;141.23;False
+140;2019;Istanbul;High School;Married;Loyal;Store;High Sensitivity;Male;27;61153.17;0;32;121.79;81.13;5;141.33;False
+38;2023;Kayseri;Bachelor;Married;Loyal;Web;Low Sensitivity;Male;39;53444.01;0;27;123.41;86.47;7;141.99;True
+110;2021;Istanbul;Bachelor;Together;Loyal;Web;High Sensitivity;Male;35;80178.61;0;93;146.13;97.12;8;142.13;False
+888;2023;Adana;Bachelor;Single;New;Web;Medium Sensitivity;Female;46;55650.94;0;18;119.91;77.28;5;142.18;False
+79;2022;Eskisehir;High School;Married;New;Store;Medium Sensitivity;Male;39;30096.11;1;13;116.46;113.19;3;142.58;True
+771;2022;Ankara;Bachelor;Single;Loyal;Web;Medium Sensitivity;Male;33;54215.23;1;0;83.04;97.71;9;142.78;False
+847;2020;Bursa;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;35;71685.06;1;2;51.93;105.71;5;142.85;True
+327;2023;Izmir;Master;Widow;Loyal;Store;Low Sensitivity;Female;66;48581.64;0;25;26.81;189.57;3;142.87;False
+155;2021;Izmir;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;38;51222.85;1;6;107.28;84.52;9;142.87;False
+717;2023;Ankara;Bachelor;Together;Loyal;Store;Low Sensitivity;Male;35;65169.97;0;16;101.73;80.85;4;142.95;True
+127;2023;Antalya;High School;Together;New;Store;Medium Sensitivity;Female;39;18955.9;0;20;148.27;105.94;3;142.98;False
+858;2024;Ankara;High School;Divorced;Loyal;Web;Low Sensitivity;Male;31;67522.01;1;11;71.55;102.97;6;143.4;False
+857;2019;Adana;Master;Single;Loyal;Store;Medium Sensitivity;Male;42;49672.16;1;9;155.99;42.33;4;143.41;True
+315;2023;Ankara;Bachelor;Married;New;Store;Medium Sensitivity;Male;27;47340.52189707366;0;47;104.69;60.15;5;143.55;False
+594;2024;Antalya;Basic;Single;Loyal;Store;Low Sensitivity;Female;44;24083.49;1;68;128.83;171.53;5;143.66;False
+417;2022;Ankara;Basic;Divorced;New;Catalog;Medium Sensitivity;Male;30;29523.28;1;43;140.31;52.22;4;143.71;False
+820;2024;Ankara;Master;Together;New;Web;High Sensitivity;Male;51;42287.35;0;50;184.03;70.42;5;143.78;False
+750;2022;Eskisehir;Bachelor;Married;Loyal;Web;Low Sensitivity;Male;52;71794.71;1;10;116.55;51.38;10;143.8;False
+74;2019;Istanbul;Bachelor;Divorced;Loyal;Web;Low Sensitivity;Male;66;34190.41;0;21;94.68;140.06;6;143.86;True
+207;2022;Istanbul;Bachelor;Together;New;Store;Low Sensitivity;Female;47;53943.21;0;21;98.56;107.47;12;143.87;False
+303;2022;Izmir;Bachelor;Together;Loyal;Store;Low Sensitivity;Male;42;35522.65;0;4;106.96;107.34;8;143.88;False
+924;2024;Bursa;Bachelor;Married;New;Store;Medium Sensitivity;Male;54;36053.14;0;48;185.25;76.54;4;144.03;False
+962;2021;Ankara;Bachelor;Married;Loyal;Web;High Sensitivity;Male;31;54619.18;2;5;110.54;78.2;6;144.5;False
+716;2021;Bursa;Bachelor;Widow;New;Store;Medium Sensitivity;Male;45;49305.12;0;56;104.1;148.11;5;144.56;False
+118;2024;Ankara;Bachelor;Divorced;New;Store;High Sensitivity;Male;27;60655.13;0;26;78.51;124.64;9;144.66;False
+555;2023;Istanbul;High School;Married;Loyal;Store;Medium Sensitivity;Female;44;32988.59;2;20;150.89;86.26;1;144.82;False
+33;2024;Adana;Bachelor;Married;New;Web;Low Sensitivity;Male;44;32106.21;0;31;193.83;56.6;5;144.82;False
+363;2023;Ankara;Bachelor;Divorced;New;Store;Low Sensitivity;Male;49;28696.7;1;58;244.98;40.75;4;145.31;False
+136;2023;Konya;Basic;Single;Loyal;Store;High Sensitivity;Male;60;24898.31;2;8;126.35;110.54;5;145.41;False
+90;2021;Istanbul;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;43;66458.41;0;37;92.61;115.59;7;145.48;True
+263;2022;Adana;High School;Married;Loyal;Store;High Sensitivity;Female;41;25854.8;1;4;124.46;107.1;7;145.64;False
+625;2019;Ankara;High School;Married;New;Store;High Sensitivity;Male;42;41549.12;1;14;181.49;38.34;3;145.75;False
+934;2022;Ankara;Bachelor;Married;Loyal;Store;Medium Sensitivity;Female;24;23630.01;1;8;98.56;140.92;6;145.82;False
+242;2020;Istanbul;High School;Married;Loyal;Store;Medium Sensitivity;Male;19;41070.12;0;17;122.14;102.51;10;146.21;True
+460;2020;Izmir;Master;Divorced;Loyal;Web;Medium Sensitivity;Female;48;63515.33;0;38;161.17;53.86;5;146.28;True
+80;2021;Kayseri;Bachelor;Married;New;Web;Medium Sensitivity;Female;33;35143.97;1;57;263.57;13.95;5;146.55;False
+535;2021;Istanbul;Master;Single;Loyal;Web;Low Sensitivity;Male;36;61716.45;1;18;154.47;42.0;7;146.63;True
+712;2023;Bursa;Basic;Together;New;Store;Low Sensitivity;Male;38;36725.52;0;45;125.0;137.4;2;146.7;False
+292;2022;Konya;High School;Divorced;Loyal;Web;Low Sensitivity;Female;32;37914.88;0;21;175.74;58.86;5;146.76;False
+941;2021;Bursa;Bachelor;Single;Loyal;Store;Low Sensitivity;Female;18;29178.08;0;26;100.76;152.41;3;146.99;False
+807;2022;Izmir;Bachelor;Married;Loyal;Web;Low Sensitivity;Male;43;29514.33;0;32;203.78;55.71;4;147.13;False
+459;2023;Eskisehir;High School;Together;Loyal;Store;Medium Sensitivity;Female;41;57939.65;1;15;125.29;74.67;2;147.33;False
+133;2020;Bursa;Bachelor;Single;Loyal;Web;High Sensitivity;Female;49;48121.75;0;16;153.15;62.65;6;147.59;True
+973;2020;Bursa;Bachelor;Married;Loyal;Store;Low Sensitivity;Male;53;58494.04;2;45;96.09;136.72;5;147.84;False
+780;2021;Antalya;High School;Married;Loyal;Store;High Sensitivity;Male;63;43775.23;2;32;155.73;84.66;4;148.03;True
+993;2020;Ankara;High School;Divorced;Loyal;Store;Low Sensitivity;Male;42;56986.63;0;19;88.21;118.95;10;148.13;True
+974;2022;Istanbul;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;32;44396.76;0;30;163.09;74.54;9;148.21;False
+489;2019;Konya;Bachelor;Together;New;Web;Medium Sensitivity;Female;34;32955.57;1;49;211.28;63.76;6;148.24;False
+970;2022;Bursa;Basic;Together;Loyal;Store;Low Sensitivity;Male;44;58242.25;0;60;90.14;160.18;3;148.27;False
+183;2020;Ankara;High School;Married;Loyal;Store;Low Sensitivity;Male;62;50184.86;0;0;127.8;68.93;6;148.35;True
+308;2020;Kayseri;Master;Married;New;Web;High Sensitivity;Female;39;84420.18;1;30;98.6;81.59;9;148.64;False
+126;2019;Antalya;High School;Married;Loyal;Store;Medium Sensitivity;Male;37;55287.32;0;46;98.05;142.07;3;148.7;True
+319;2022;Izmir;High School;Widow;Loyal;Catalog;Medium Sensitivity;Male;33;36702.01;0;77;76.93;151.43;8;148.76;False
+921;2022;Ankara;Bachelor;Single;New;Catalog;High Sensitivity;Female;32;34143.3;0;55;25.35;182.95;8;148.88;False
+837;2023;Istanbul;Bachelor;Married;Loyal;Store;High Sensitivity;Male;37;71033.22;0;18;88.23;99.32;7;149.18;False
+425;2024;Eskisehir;Bachelor;Married;Loyal;Store;Low Sensitivity;Female;54;48852.12;1;62;171.01;96.83;3;149.19;False
+360;2019;Istanbul;Master;Married;Loyal;Web;Medium Sensitivity;Female;46;69816.96;0;0;83.78;86.35;9;149.43;True
+675;2021;Konya;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;28;43052.29;0;19;105.39;124.66;10;149.57;False
+82;2024;Antalya;Bachelor;Single;Loyal;Web;Medium Sensitivity;Female;38;31680.95;0;8;141.94;93.64;7;150.11;True
+753;2023;Gaziantep;High School;Single;New;Catalog;High Sensitivity;Male;20;25970.8;0;23;129.35;58.84;3;150.48;False
+866;2020;Istanbul;Bachelor;Together;Loyal;Store;Low Sensitivity;Male;34;41182.56;0;3;186.31;30.99;7;150.66;False
+669;2024;Istanbul;Bachelor;Single;Loyal;Web;Medium Sensitivity;Female;18;37881.25;0;0;150.58;68.3;7;150.69;False
+695;2020;Istanbul;Bachelor;Divorced;Loyal;Store;Low Sensitivity;Male;45;51013.89;1;19;128.48;92.05;4;150.7;False
+101;2020;Gaziantep;High School;Divorced;Loyal;Web;Medium Sensitivity;Female;45;39883.79;0;22;111.4;128.7;7;150.76;False
+790;2022;Adana;Basic;Single;Loyal;Web;Low Sensitivity;Male;21;15029.96;0;34;209.78;79.9;6;150.95;False
+238;2022;Gaziantep;Bachelor;Single;Loyal;Web;Medium Sensitivity;Male;30;76591.66;1;11;124.66;50.45;7;150.98;False
+261;2022;Ankara;High School;Single;Loyal;Catalog;High Sensitivity;Female;22;41667.25;0;63;132.87;77.15;4;151.04;True
+724;2020;Kayseri;Basic;Married;Loyal;Store;Low Sensitivity;Female;43;59572.16;1;49;100.14;141.36;7;151.08;True
+813;2022;Ankara;Bachelor;Married;Loyal;Web;High Sensitivity;Male;33;39153.72;0;11;133.36;96.4;7;151.09;False
+935;2019;Ankara;High School;Married;Loyal;Store;Low Sensitivity;Female;34;39906.41;0;21;103.23;137.16;4;151.54;False
+392;2023;Konya;Bachelor;Single;Loyal;Web;High Sensitivity;Female;22;26427.0;0;5;162.73;79.82;8;151.54;True
+164;2024;Bursa;Master;Together;Loyal;Store;Low Sensitivity;Female;34;76148.34;0;35;117.63;85.57;6;151.68;False
+450;2021;Gaziantep;Bachelor;Together;Loyal;Store;Medium Sensitivity;Female;39;64184.59;1;3;133.78;52.86;6;152.2;False
+823;2023;Konya;Bachelor;Single;Loyal;Store;Low Sensitivity;Male;52;35497.32;0;8;157.09;76.75;3;152.21;False
+892;2023;Konya;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;49;62405.52;0;34;102.47;120.62;5;152.22;False
+1010;2023;Konya;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;49;62405.52;0;34;102.47;120.62;5;152.22;False
+128;2019;Istanbul;Bachelor;Single;Loyal;Store;Medium Sensitivity;Female;45;86663.13;0;24;92.92;84.22;4;152.36;True
+574;2023;Konya;Master;Widow;Loyal;Store;High Sensitivity;Male;58;20947.53;1;9;146.15;110.97;3;152.77;False
+697;2022;Istanbul;High School;Single;Loyal;Web;Medium Sensitivity;Female;40;47138.84;0;27;127.9;111.03;9;152.92;False
+420;2021;Istanbul;Bachelor;Married;New;Web;Low Sensitivity;Female;34;43486.11;0;94;174.46;143.46;8;153.24;False
+658;2022;Konya;Bachelor;Married;New;Store;Medium Sensitivity;Female;58;32242.47;2;33;219.82;48.25;0;153.43;False
+619;2023;Istanbul;Master;Together;Loyal;Web;Medium Sensitivity;Female;27;47340.52189707366;0;15;77.91;64.17;11;153.75;False
+448;2021;Ankara;Bachelor;Married;Loyal;Catalog;Low Sensitivity;Female;34;31023.05;1;47;131.74;81.34;4;153.81;False
+856;2020;Ankara;Bachelor;Married;Loyal;Store;High Sensitivity;Female;47;40135.0;2;36;190.26;70.3;5;153.82;False
+723;2022;Istanbul;Bachelor;Divorced;Loyal;Web;Medium Sensitivity;Female;37;72626.66;1;56;136.24;98.95;10;153.86;False
+293;2022;Istanbul;Bachelor;Single;New;Web;Low Sensitivity;Female;34;64233.22;1;31;83.26;137.38;5;154.14;False
+779;2019;Izmir;Master;Single;Loyal;Store;Low Sensitivity;Male;39;50860.06;1;16;137.55;86.23;3;154.17;False
+199;2020;Gaziantep;Bachelor;Widow;Loyal;Store;High Sensitivity;Male;46;34067.08;0;12;195.06;49.49;5;154.56;False
+756;2022;Istanbul;High School;Married;New;Store;Low Sensitivity;Male;43;58577.12;1;28;124.41;102.61;1;154.92;False
+769;2022;Adana;Basic;Married;Loyal;Web;High Sensitivity;Female;31;36019.46;0;27;79.92;178.97;5;155.01;False
+799;2019;Adana;Phd;Married;New;Store;Medium Sensitivity;Female;37;54367.59;2;36;162.99;80.05;9;155.57;False
+480;2022;Kayseri;Bachelor;Married;Loyal;Store;High Sensitivity;Female;32;57980.89;0;24;76.88;147.94;9;155.64;False
+234;2019;Adana;Bachelor;Married;Loyal;Catalog;High Sensitivity;Female;54;56688.37;0;29;98.22;61.35;4;155.71;False
+531;2023;Istanbul;Master;Married;Loyal;Web;Low Sensitivity;Female;44;49132.09;0;26;124.87;115.38;8;155.84;True
+216;2024;Ankara;Master;Divorced;New;Web;Low Sensitivity;Female;40;48674.86;0;47;136.95;126.99;4;155.91;False
+718;2020;Istanbul;Basic;Married;New;Store;Medium Sensitivity;Female;42;35437.18;0;40;161.88;113.69;6;155.91;False
+266;2021;Gaziantep;Bachelor;Single;Loyal;Web;Low Sensitivity;Male;31;70534.09;0;36;148.21;72.02;8;155.95;False
+883;2023;Istanbul;Master;Married;New;Web;Medium Sensitivity;Female;36;69824.97;1;68;164.58;91.79;5;156.06;True
+869;2024;Istanbul;Basic;Married;Loyal;Web;Medium Sensitivity;Male;39;32790.8;0;17;136.19;118.51;7;156.12;True
+781;2021;Istanbul;Bachelor;Single;Loyal;Store;High Sensitivity;Female;28;41954.43;1;57;27.53;92.63283551967709;9;156.16;False
+343;2021;Istanbul;Master;Single;Loyal;Store;Medium Sensitivity;Male;41;57751.14;0;84;239.0;52.59;3;156.18;False
+468;2021;Izmir;High School;Married;Loyal;Web;Medium Sensitivity;Male;20;33412.84;0;47;192.04;94.77;10;156.28;False
+252;2023;Istanbul;High School;Married;New;Store;Medium Sensitivity;Female;34;42017.55;0;38;161.29;103.61;5;156.51;False
+957;2022;Kayseri;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;42;20831.83;2;41;235.1;65.88;10;157.6;False
+17;2022;Antalya;Bachelor;Together;Loyal;Store;Low Sensitivity;Male;43;67983.06;0;59;201.49;52.07;1;158.44;False
+870;2020;Adana;Master;Married;Loyal;Store;Low Sensitivity;Female;47;53986.04;1;0;92.46;117.34;3;158.58;False
+514;2022;Izmir;Bachelor;Single;New;Web;Low Sensitivity;Male;19;55642.53;3;40;212.15;39.12;5;158.71;False
+439;2024;Izmir;Master;Together;Loyal;Store;Low Sensitivity;Female;43;82650.7;1;38;136.47;73.43;5;158.77;True
+764;2019;Antalya;Bachelor;Single;Loyal;Store;Low Sensitivity;Female;43;50858.39;1;24;47.42;193.89;6;159.01;True
+636;2021;Konya;High School;Married;Loyal;Web;High Sensitivity;Female;50;80914.63;0;20;93.57;99.81;8;159.09;False
+31;2024;Ankara;High School;Married;Loyal;Web;Medium Sensitivity;Female;35;72383.93;1;17;146.78;55.87;5;159.16;False
+839;2021;Bursa;Bachelor;Widow;Loyal;Web;High Sensitivity;Male;56;52258.18;0;5;177.63;41.2;5;159.16;False
+323;2020;Antalya;High School;Single;Loyal;Store;Low Sensitivity;Male;41;26964.44;0;62;73.48;92.63283551967709;3;159.21;False
+313;2022;Eskisehir;High School;Single;Loyal;Web;Medium Sensitivity;Female;52;44659.71;1;9;119.02;115.65;5;159.4;False
+537;2022;Istanbul;High School;Married;New;Catalog;Medium Sensitivity;Male;35;64712.86;0;50;107.41;70.14;8;159.42;False
+386;2021;Istanbul;High School;Together;New;Catalog;Low Sensitivity;Female;38;22378.44;1;49;101.65;136.43;3;159.45;False
+758;2019;Istanbul;Phd;Single;Loyal;Web;High Sensitivity;Female;19;42777.64;0;17;159.12;87.76;13;159.81;False
+615;2022;Ankara;Master;Married;Loyal;Web;Medium Sensitivity;Female;45;71277.78;1;24;98.35;115.98;3;160.5;False
+631;2021;Bursa;Bachelor;Married;Loyal;Store;Low Sensitivity;Male;50;47340.52189707366;1;25;37.92;132.29;2;160.58;False
+761;2022;Eskisehir;High School;Single;Loyal;Catalog;Low Sensitivity;Male;27;38549.05;0;7;66.39;104.71;5;160.74;False
+504;2022;Konya;High School;Divorced;New;Web;High Sensitivity;Female;27;38046.04;1;17;155.48;100.66;6;161.11;False
+521;2023;Istanbul;Basic;Single;Loyal;Catalog;Low Sensitivity;Male;39;21329.23;0;13;101.04;102.34;6;161.12;False
+998;2019;Kayseri;Master;Together;Loyal;Web;Low Sensitivity;Male;51;36637.92;1;25;225.62;41.53;8;161.24;True
+685;2023;Istanbul;Bachelor;Married;Loyal;Catalog;High Sensitivity;Female;41;70238.09;0;20;99.56;40.56;4;161.26;True
+926;2019;Kayseri;Phd;Widow;Loyal;Web;Medium Sensitivity;Female;58;73507.06;0;19;95.32;112.29;12;161.59;False
+408;2020;Eskisehir;Master;Together;Loyal;Web;Low Sensitivity;Male;35;58808.51;0;23;134.82;98.55;6;161.6;False
+931;2019;Izmir;High School;Together;Loyal;Web;Low Sensitivity;Female;59;90120.6;0;10;47.04;126.64;10;161.62;False
+20;2022;Izmir;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;43;37669.08;0;28;122.8;146.97;3;161.71;False
+705;2020;Antalya;Bachelor;Married;New;Web;Low Sensitivity;Female;44;41848.32;0;23;71.4;187.01;6;161.8;False
+763;2023;Istanbul;Bachelor;Single;Loyal;Web;High Sensitivity;Female;44;56435.72;0;50;103.64;163.15;6;161.88;False
+18;2021;Adana;Bachelor;Single;New;Store;Medium Sensitivity;Female;51;34800.4;0;14;103.61;155.69;4;162.06;False
+156;2022;Kayseri;Master;Married;New;Catalog;Low Sensitivity;Male;42;60173.86;0;15;90.38;60.41;4;162.07;False
+449;2019;Eskisehir;Bachelor;Single;Loyal;Web;Low Sensitivity;Female;54;55227.9;0;11;188.33;39.02;7;162.62;True
+214;2022;Adana;Basic;Together;Loyal;Store;High Sensitivity;Female;59;27235.54;0;7;58.88;205.03;2;162.74;False
+581;2022;Istanbul;High School;Married;Loyal;Web;Low Sensitivity;Female;37;35752.67;1;25;108.74;162.55;4;162.81;True
+166;2021;Antalya;Master;Married;Loyal;Web;Low Sensitivity;Female;55;51000.41;0;38;134.8;128.88;5;163.02;False
+224;2020;Istanbul;Master;Married;Loyal;Web;Low Sensitivity;Female;41;72537.77;1;13;154.27;51.19;6;163.23;False
+515;2024;Gaziantep;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;51;68565.15;1;2;122.18;77.07;7;163.24;True
+36;2023;Istanbul;High School;Married;Loyal;Store;High Sensitivity;Male;20;44298.95;1;17;195.92;55.42;6;163.48;False
+538;2022;Eskisehir;High School;Together;New;Catalog;High Sensitivity;Male;39;37983.49;0;79;190.18;65.27;2;163.48;False
+462;2021;Ankara;Bachelor;Married;New;Catalog;Medium Sensitivity;Male;49;55115.56;2;67;81.74;136.09;6;163.7;False
+253;2023;Istanbul;Master;Together;New;Store;Low Sensitivity;Female;37;80551.05;0;19;158.52;43.16;4;163.96;False
+488;2024;Ankara;High School;Married;New;Catalog;Medium Sensitivity;Female;27;52380.14;0;59;75.95;138.08;4;164.22;False
+937;2024;Antalya;Master;Together;Loyal;Web;Medium Sensitivity;Female;35;60556.46;1;0;132.17;78.37;11;164.24;True
+464;2021;Izmir;Basic;Married;New;Web;Medium Sensitivity;Male;56;52745.15;1;34;153.7;105.46;4;164.33;False
+604;2023;Antalya;Bachelor;Married;Loyal;Catalog;Low Sensitivity;Male;32;53271.36;0;43;86.4;109.57;4;164.6;False
+867;2024;Eskisehir;Master;Together;New;Store;Medium Sensitivity;Female;44;60360.54;0;46;234.38;29.15;4;165.63;False
+336;2023;Konya;Phd;Single;Loyal;Store;Medium Sensitivity;Female;40;44607.96;1;19;142.67;114.42;6;165.69;False
+995;2023;Adana;High School;Married;Loyal;Store;Medium Sensitivity;Female;42;29231.36;0;14;98.93;175.19;5;165.75;False
+64;2020;Istanbul;Bachelor;Together;Loyal;Catalog;Low Sensitivity;Female;33;60247.89;0;60;80.5;125.95;3;165.75;False
+672;2023;Eskisehir;Master;Single;Loyal;Web;Low Sensitivity;Male;29;67690.56;0;17;185.56;36.9;7;166.31;False
+586;2022;Istanbul;Phd;Single;New;Web;High Sensitivity;Female;30;70995.89;0;11;141.91;69.49;5;166.47;True
+601;2023;Ankara;High School;Divorced;Loyal;Catalog;Medium Sensitivity;Female;40;36031.09;0;24;70.16;133.93;5;166.67;False
+14;2022;Istanbul;High School;Married;Loyal;Web;Medium Sensitivity;Male;56;45941.44;1;36;131.9;143.96;5;166.88;False
+326;2023;Adana;Basic;Married;New;Store;Low Sensitivity;Female;44;37800.74;1;32;128.29;155.4;2;167.07;False
+624;2024;Izmir;Bachelor;Divorced;Loyal;Web;Low Sensitivity;Female;55;61785.6;1;41;58.31;200.47;5;167.16;False
+915;2020;Istanbul;Bachelor;Married;New;Web;High Sensitivity;Female;42;53872.83;0;52;98.07;184.76;4;167.45;False
+549;2021;Ankara;High School;Married;Loyal;Web;High Sensitivity;Male;26;25961.53;0;7;192.54;82.12;8;167.63;False
+282;2022;Antalya;Master;Married;New;Web;Low Sensitivity;Male;53;41635.42;1;29;170.2;105.73;6;167.67;False
+497;2021;Kayseri;Phd;Widow;New;Web;Medium Sensitivity;Male;58;47340.52189707366;0;57;88.8;131.38;5;167.68;False
+963;2024;Izmir;High School;Divorced;Loyal;Store;Low Sensitivity;Male;46;49256.91;0;66;190.39;115.76;4;168.19;False
+951;2021;Ankara;High School;Together;Loyal;Web;Medium Sensitivity;Female;55;53838.54;0;42;166.83;106.61;7;168.26;False
+407;2024;Bursa;Master;Married;Loyal;Store;High Sensitivity;Female;41;59318.6;1;30;180.21;72.28;2;168.32;False
+679;2021;Bursa;Master;Married;Loyal;Web;High Sensitivity;Male;28;28952.64;0;33;156.7;143.26;5;168.34;False
+873;2022;Kayseri;Master;Married;New;Web;Medium Sensitivity;Male;44;67868.73;0;52;204.91;59.38;6;168.45;False
+503;2020;Istanbul;Bachelor;Single;Loyal;Web;Medium Sensitivity;Male;60;46766.99;1;27;49.44;92.63283551967709;5;168.86;False
+206;2021;Istanbul;Master;Single;Loyal;Store;High Sensitivity;Female;34;56650.23;0;82;161.22;153.33;7;169.12;False
+508;2023;Izmir;Bachelor;Married;New;Web;Low Sensitivity;Female;47;38076.17;0;78;214.48;123.18;11;169.37;False
+917;2024;Eskisehir;Master;Married;Loyal;Catalog;High Sensitivity;Male;32;27257.54;0;27;168.44;56.98;7;169.59;True
+861;2019;Gaziantep;High School;Single;Loyal;Web;High Sensitivity;Female;58;50153.99;0;63;240.74;63.57;4;169.69;False
+433;2023;Istanbul;Bachelor;Together;Loyal;Store;Low Sensitivity;Female;46;53332.42;1;9;142.22;98.75;8;169.8;False
+727;2020;Ankara;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;52;52692.28;0;25;126.99;132.52;6;169.88;False
+687;2019;Izmir;High School;Together;New;Store;Low Sensitivity;Female;22;47159.65;2;59;262.88;41.82;7;169.91;False
+510;2020;Kayseri;Bachelor;Single;Loyal;Web;Low Sensitivity;Female;50;56257.92;1;21;87.97;162.16;4;169.98;False
+743;2021;Gaziantep;Bachelor;Single;Loyal;Store;Medium Sensitivity;Female;30;35679.62;0;18;177.47;99.33;6;169.98;True
+768;2024;Antalya;High School;Married;Loyal;Web;Medium Sensitivity;Female;55;41022.87;0;8;232.18;26.39;5;170.23;False
+524;2023;Antalya;Bachelor;Married;Loyal;Store;Low Sensitivity;Female;50;80150.81;1;82;210.16;72.57;7;170.42;False
+437;2023;Istanbul;High School;Together;New;Catalog;High Sensitivity;Male;66;48925.84;0;39;101.97;106.56;6;170.43;False
+688;2022;Ankara;High School;Divorced;New;Catalog;Medium Sensitivity;Female;45;36276.69;0;83;237.37;37.74;6;170.53;False
+667;2019;Kayseri;Bachelor;Married;New;Web;High Sensitivity;Female;53;64017.06;0;20;143.7;95.1;7;170.55;False
+174;2023;Eskisehir;Bachelor;Married;New;Web;Low Sensitivity;Male;60;26495.51;0;16;154.12;135.29;8;170.77;False
+646;2023;Gaziantep;Basic;Single;Loyal;Catalog;Medium Sensitivity;Male;22;45830.63;0;7;78.18;100.57;7;170.78;False
+367;2023;Ankara;High School;Married;New;Web;Low Sensitivity;Male;34;32571.87;2;81;269.18;82.54;6;170.9;False
+842;2023;Gaziantep;Master;Married;Loyal;Web;Medium Sensitivity;Female;33;78942.56;0;79;75.02;207.12;8;170.93;False
+680;2020;Adana;Basic;Together;Loyal;Web;Low Sensitivity;Male;32;35767.99;0;27;177.89;110.86;9;171.23;False
+942;2024;Istanbul;Bachelor;Together;Loyal;Store;Medium Sensitivity;Female;44;40730.44;1;34;153.51;135.71;2;171.26;False
+401;2023;Izmir;High School;Widow;Loyal;Store;Medium Sensitivity;Male;35;33275.88;0;74;277.21;66.59;3;171.31;False
+469;2024;Istanbul;Bachelor;Single;Loyal;Store;High Sensitivity;Male;36;58993.06;0;0;176.5;50.06;3;171.8;False
+290;2022;Antalya;Bachelor;Widow;Loyal;Web;Medium Sensitivity;Female;55;48120.61;0;37;140.36;142.58;8;171.91;False
+148;2019;Kayseri;Master;Married;Loyal;Store;Low Sensitivity;Female;65;29191.58;0;2;213.31;59.99;2;172.47;False
+228;2022;Konya;Master;Single;New;Store;Medium Sensitivity;Male;25;56081.61;0;37;180.67;92.47;2;172.89;False
+828;2023;Istanbul;High School;Married;New;Store;Medium Sensitivity;Male;41;53994.71;3;25;197.39;65.72;5;172.91;False
+578;2019;Gaziantep;High School;Married;Loyal;Catalog;Low Sensitivity;Male;62;54820.16;0;79;196.87;51.25;4;172.92;False
+55;2020;Kayseri;Basic;Married;Loyal;Web;High Sensitivity;Female;43;32873.65;0;32;132.99;168.61;5;172.98;True
+71;2024;Adana;High School;Single;New;Store;Low Sensitivity;Male;34;59039.93;0;27;177.29;81.02;6;173.1;False
+752;2024;Istanbul;Basic;Single;New;Store;Low Sensitivity;Male;41;19591.16;0;18;228.58;77.92;1;173.45;False
+678;2020;Istanbul;Bachelor;Married;Loyal;Store;High Sensitivity;Female;46;31739.72;0;23;141.21;153.19;7;173.51;False
+500;2023;Bursa;High School;Widow;New;Web;High Sensitivity;Male;66;33779.14;0;11;231.34;47.68;5;173.88;False
+235;2021;Adana;Basic;Married;Loyal;Store;High Sensitivity;Male;53;30883.98;1;9;131.62;149.89;3;174.14;False
+441;2020;Adana;High School;Divorced;Loyal;Web;High Sensitivity;Male;40;43515.52;0;40;212.35;84.83;4;174.26;False
+835;2024;Bursa;High School;Married;Loyal;Store;Low Sensitivity;Male;30;53239.41;0;1;72.63;168.08;2;174.38;False
+520;2023;Izmir;High School;Married;Loyal;Catalog;Medium Sensitivity;Male;53;61345.37;0;35;73.24;120.37;4;174.56;True
+115;2020;Adana;High School;Divorced;New;Store;Low Sensitivity;Female;45;41496.82;0;22;154.08;127.17;3;174.68;False
+617;2020;Ankara;Bachelor;Married;New;Web;Low Sensitivity;Male;28;70848.0;0;24;222.0;19.01;6;174.83;False
+550;2020;Bursa;Master;Together;New;Catalog;Medium Sensitivity;Female;33;70812.29;1;24;97.86;70.65;0;174.93;False
+54;2021;Ankara;Basic;Together;Loyal;Web;High Sensitivity;Male;28;62549.58;1;28;125.88;132.08;6;175.12;False
+775;2024;Istanbul;Bachelor;Divorced;Loyal;Web;Low Sensitivity;Female;53;61990.22;0;40;267.93;111.18;6;175.3;False
+849;2023;Konya;Basic;Single;Loyal;Store;Low Sensitivity;Male;43;32185.27;0;40;185.07;130.63;3;175.38;False
+519;2019;Antalya;Phd;Single;Loyal;Web;Low Sensitivity;Male;33;34059.58;0;29;254.44;46.68;6;175.46;False
+583;2020;Izmir;Basic;Divorced;New;Web;High Sensitivity;Male;50;48150.17;1;40;157.0;135.7;8;175.51;False
+778;2022;Kayseri;High School;Married;New;Store;High Sensitivity;Male;28;32082.0;1;29;206.23;98.26;5;175.74;True
+132;2022;Konya;Bachelor;Divorced;Loyal;Web;Medium Sensitivity;Male;24;70036.35;1;46;130.91;136.96;5;175.76;False
+904;2019;Ankara;Master;Married;Loyal;Store;High Sensitivity;Female;31;36227.88;1;2;186.76;82.54;7;175.9;False
+184;2024;Gaziantep;Bachelor;Single;Loyal;Web;Low Sensitivity;Male;47;47793.85;0;22;121.2;153.21;4;175.96;False
+52;2022;Konya;High School;Married;Loyal;Store;Medium Sensitivity;Male;37;41192.43;0;36;172.47;127.7;6;176.45;False
+826;2022;Bursa;Bachelor;Married;Loyal;Web;High Sensitivity;Male;41;62084.81;2;38;134.08;138.36;10;176.71;False
+432;2021;Istanbul;Bachelor;Married;Loyal;Store;High Sensitivity;Female;42;42360.62;1;5;70.5;195.17;8;177.01;True
+706;2022;Antalya;Master;Together;Loyal;Store;Medium Sensitivity;Female;49;46686.14;0;39;201.93;94.76;6;177.13;False
+547;2024;Konya;Master;Married;New;Store;Low Sensitivity;Female;36;62836.84;0;19;186.37;65.62;4;177.46;False
+21;2024;Eskisehir;Bachelor;Together;New;Web;Medium Sensitivity;Male;34;47340.52189707366;0;13;123.16;70.07;2;178.23;False
+325;2022;Izmir;Master;Married;Loyal;Store;Medium Sensitivity;Female;44;71102.48;0;43;132.11;135.5;5;178.27;False
+486;2022;Ankara;Basic;Single;New;Store;Medium Sensitivity;Male;40;45013.79;0;34;173.13;123.31;0;178.65;False
+629;2022;Gaziantep;High School;Married;Loyal;Web;Low Sensitivity;Male;32;42173.37;0;13;98.01;179.67;8;178.66;True
+501;2022;Izmir;Bachelor;Together;Loyal;Store;Low Sensitivity;Male;32;61300.94;1;34;160.53;112.64;7;178.88;True
+953;2024;Gaziantep;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;41;59167.21;0;21;157.15;105.0;5;178.92;False
+137;2021;Izmir;High School;Together;New;Store;Low Sensitivity;Male;52;25612.98;1;29;145.12;174.87;6;179.08;False
+638;2022;Adana;High School;Single;Loyal;Web;Medium Sensitivity;Female;44;46902.05;0;10;137.64;131.07;7;179.31;True
+444;2022;Ankara;Basic;Married;Loyal;Web;High Sensitivity;Male;49;55574.31;1;4;187.29;62.32;3;179.34;False
+809;2021;Ankara;High School;Single;Loyal;Web;Low Sensitivity;Male;29;53356.7;0;14;207.66;56.11;6;179.36;False
+147;2020;Bursa;Bachelor;Together;Loyal;Store;Medium Sensitivity;Female;30;37825.29;0;33;170.84;136.43;6;179.46;True
+359;2021;Konya;Basic;Married;Loyal;Catalog;High Sensitivity;Male;52;25381.74;0;79;77.61;92.63283551967709;4;179.59;False
+104;2020;Ankara;High School;Divorced;New;Catalog;Medium Sensitivity;Female;29;74818.6;0;34;104.78;77.86;2;179.91;False
+560;2023;Antalya;Basic;Together;Loyal;Web;Medium Sensitivity;Female;45;28343.81;0;16;162.82;140.75;7;180.04;False
+812;2020;Istanbul;High School;Widow;Loyal;Web;Low Sensitivity;Female;71;70341.53;0;14;141.62;98.76;6;180.08;False
+878;2023;Izmir;Master;Single;Loyal;Web;Medium Sensitivity;Male;37;77254.73;0;20;93.06;144.29;7;180.35;False
+413;2024;Istanbul;Bachelor;Together;Loyal;Store;Medium Sensitivity;Female;32;79151.49;0;60;123.54;155.14;5;180.6;False
+859;2023;Konya;High School;Single;Loyal;Catalog;Medium Sensitivity;Female;28;27595.68;0;25;123.81;119.63;5;180.97;False
+7;2021;Izmir;Bachelor;Single;Loyal;Web;Low Sensitivity;Female;51;31921.19;0;15;234.98;64.36;7;181.17;True
+58;2021;Istanbul;Bachelor;Together;New;Store;Medium Sensitivity;Male;24;81935.4;0;30;154.74;88.39;3;181.27;False
+369;2023;Istanbul;Master;Married;New;Web;Low Sensitivity;Male;54;54153.26;1;19;99.85;172.21;5;181.56;False
+886;2020;Adana;Bachelor;Divorced;Loyal;Web;High Sensitivity;Male;25;30732.76;0;26;128.79;186.26;6;182.26;False
+334;2023;Ankara;High School;Married;Loyal;Web;Medium Sensitivity;Male;36;56412.13;1;37;57.83;92.63283551967709;5;182.37;False
+642;2023;Antalya;Master;Together;New;Catalog;Low Sensitivity;Male;45;62436.3;0;89;134.95;130.38;3;182.48;False
+78;2022;Eskisehir;Basic;Married;Loyal;Web;Low Sensitivity;Female;39;40570.61;0;13;215.44;71.76;9;182.62;False
+427;2021;Ankara;Bachelor;Together;Loyal;Store;Low Sensitivity;Male;38;54503.44;0;15;105.7;163.82;4;182.84;False
+487;2022;Ankara;Bachelor;Married;Loyal;Store;High Sensitivity;Female;44;25346.35;0;27;265.5;59.57;8;182.87;False
+983;2023;Ankara;Bachelor;Together;Loyal;Web;Medium Sensitivity;Female;34;69368.56;1;17;159.62;90.57;5;182.9;False
+123;2021;Istanbul;Bachelor;Married;Loyal;Catalog;Medium Sensitivity;Female;45;74671.71;0;42;122.67;74.43;3;182.94;False
+353;2023;Antalya;Bachelor;Single;Loyal;Web;Medium Sensitivity;Male;37;41086.52;1;61;240.65;98.94;5;183.04;False
+428;2020;Istanbul;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;28;50844.89;0;37;172.2;127.01;7;183.04;False
+960;2021;Bursa;Bachelor;Married;New;Store;High Sensitivity;Female;30;74146.11;0;43;206.77;66.0;2;183.54;False
+122;2022;Ankara;Bachelor;Married;New;Web;High Sensitivity;Female;55;51698.25;0;60;208.25;115.79;5;183.58;False
+729;2021;Istanbul;Bachelor;Married;Loyal;Store;Medium Sensitivity;Male;36;42111.33;0;14;199.35;88.58;5;183.65;False
+354;2022;Antalya;Bachelor;Together;Loyal;Web;Medium Sensitivity;Male;43;63935.31;0;29;145.62;127.9;5;184.18;True
+106;2024;Kayseri;Bachelor;Single;Loyal;Store;High Sensitivity;Male;24;36789.84;0;16;134.33;164.77;5;184.34;False
+239;2023;Izmir;Bachelor;Married;Loyal;Store;Low Sensitivity;Female;43;53960.68;0;13;76.07;195.15;7;184.54;True
+553;2023;Antalya;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;47;50608.91;0;33;184.17;113.8;5;184.57;False
+800;2022;Kayseri;High School;Single;New;Web;Low Sensitivity;Female;55;25311.04;0;35;205.57;131.72;3;184.76;False
+483;2023;Ankara;Bachelor;Together;Loyal;Store;Medium Sensitivity;Male;49;47064.32;0;14;118.65;164.69;6;185.09;False
+431;2021;Kayseri;Master;Married;New;Store;Low Sensitivity;Male;69;70655.48;0;38;208.63;67.76;3;185.74;False
+440;2022;Eskisehir;Bachelor;Divorced;Loyal;Web;High Sensitivity;Female;56;40237.22;0;9;183.17;106.41;7;186.06;False
+108;2023;Istanbul;Bachelor;Married;Loyal;Catalog;Low Sensitivity;Male;47;78167.08;0;29;72.86;110.77;3;186.13;False
+389;2021;Konya;Phd;Together;Loyal;Web;Medium Sensitivity;Female;43;70402.73;0;28;135.82;131.16;9;186.36;False
+854;2022;Ankara;Phd;Together;New;Web;Medium Sensitivity;Male;50;52165.74;0;19;160.91;123.19;8;186.59;False
+746;2019;Adana;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;42;60368.58;2;29;111.07;172.25;9;186.72;False
+249;2020;Antalya;Bachelor;Divorced;Loyal;Catalog;Medium Sensitivity;Male;21;42325.85;0;70;153.32;128.51;3;186.87;False
+939;2021;Adana;Bachelor;Married;Loyal;Web;High Sensitivity;Male;56;71109.84;0;13;177.83;72.84;9;186.96;False
+289;2023;Eskisehir;Bachelor;Together;New;Catalog;Low Sensitivity;Female;63;37850.53;1;45;190.41;70.95;1;187.03;False
+641;2023;Ankara;Master;Widow;New;Web;Medium Sensitivity;Male;34;70737.16;0;16;107.89;147.67;5;187.55;True
+748;2022;Eskisehir;Bachelor;Together;Loyal;Web;High Sensitivity;Female;54;35233.27;1;6;179.68;116.94;5;187.73;False
+852;2022;Istanbul;Basic;Married;Loyal;Catalog;Low Sensitivity;Female;43;36694.23;3;68;238.4;51.49;9;187.99;False
+12;2022;Istanbul;High School;Married;Loyal;Catalog;Low Sensitivity;Female;43;27928.86;0;25;175.42;81.22;9;188.5;False
+419;2020;Istanbul;High School;Together;Loyal;Web;Low Sensitivity;Female;49;33249.55;0;6;153.26;148.07;5;188.73;False
+129;2022;Izmir;Bachelor;Married;Loyal;Store;Medium Sensitivity;Male;39;36740.02;0;9;188.68;111.14;4;188.89;False
+700;2023;Konya;High School;Married;Loyal;Store;High Sensitivity;Female;40;53155.31;1;39;219.76;89.25;7;189.08;False
+443;2019;Ankara;Basic;Together;Loyal;Catalog;High Sensitivity;Female;46;22059.59;0;13;155.38;99.8;3;190.2;False
+241;2020;Kayseri;Bachelor;Married;Loyal;Web;Low Sensitivity;Male;54;56357.42;1;51;269.15;50.39;3;190.23;False
+707;2020;Bursa;High School;Single;New;Store;Medium Sensitivity;Male;56;42850.83;0;25;115.24;195.59;8;190.24;False
+176;2019;Ankara;High School;Single;Loyal;Web;High Sensitivity;Male;28;51965.57;2;27;111.7;188.2;4;190.32;False
+451;2022;Bursa;Master;Divorced;Loyal;Store;High Sensitivity;Male;41;31323.68;0;2;124.6;178.65;4;190.65;False
+899;2022;Konya;Bachelor;Married;Loyal;Catalog;Low Sensitivity;Male;30;47958.23;0;58;229.98;37.62;5;190.75;False
+922;2023;Izmir;Bachelor;Single;Loyal;Store;High Sensitivity;Male;51;62643.62;0;45;125.76;179.4;7;190.95;False
+568;2021;Istanbul;High School;Married;Loyal;Store;Medium Sensitivity;Female;37;71765.32;0;12;183.05;73.45;4;191.29;True
+35;2020;Ankara;Bachelor;Married;New;Catalog;Low Sensitivity;Female;36;52227.3;0;33;159.51;75.86;3;191.44;False
+659;2020;Eskisehir;Bachelor;Single;New;Web;Low Sensitivity;Male;47;40530.11;0;93;115.29;92.63283551967709;6;191.73;False
+737;2023;Konya;Master;Together;Loyal;Web;Medium Sensitivity;Male;51;41728.88;0;57;233.84;116.64;9;191.95;False
+632;2024;Adana;Bachelor;Married;Loyal;Web;High Sensitivity;Male;51;69749.52;1;19;201.0;68.65;8;192.71;False
+840;2022;Izmir;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;48;38996.45;1;1;134.35;160.55;3;192.79;False
+590;2020;Gaziantep;High School;Married;Loyal;Store;Medium Sensitivity;Female;42;35525.79;0;17;238.68;78.95;5;192.92;True
+476;2024;Ankara;Bachelor;Divorced;Loyal;Web;Low Sensitivity;Female;39;61287.88;0;51;98.78;92.63283551967709;4;193.29;False
+561;2020;Ankara;Bachelor;Married;New;Web;High Sensitivity;Female;39;69487.74;0;41;147.13;148.03;9;193.33;False
+209;2024;Eskisehir;High School;Together;Loyal;Store;Low Sensitivity;Female;32;44590.91;0;0;137.93;149.27;4;193.63;False
+24;2020;Gaziantep;High School;Married;Loyal;Store;High Sensitivity;Male;26;17651.82;2;8;191.8;143.73;8;193.86;False
+747;2021;Ankara;High School;Married;Loyal;Catalog;Low Sensitivity;Female;43;75838.11;0;42;148.09;67.7;7;194.15;False
+341;2019;Istanbul;High School;Married;Loyal;Catalog;High Sensitivity;Female;50;25653.75;1;23;159.27;108.81;2;194.17;False
+223;2022;Istanbul;Bachelor;Married;New;Store;Low Sensitivity;Female;35;76464.94;1;66;111.27;202.69;3;194.25;False
+233;2021;Istanbul;Bachelor;Married;New;Store;High Sensitivity;Female;29;45017.69;1;31;124.72414732593339;31.68;5;195.15;True
+762;2020;Izmir;Bachelor;Married;New;Store;Low Sensitivity;Male;56;73260.17;0;76;197.98;133.54;0;195.34;False
+298;2019;Eskisehir;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;44;47340.52189707366;2;18;116.95;86.85;10;195.56;False
+467;2023;Istanbul;Bachelor;Married;New;Catalog;Medium Sensitivity;Female;40;81799.26;0;50;130.3;88.4;2;195.72;False
+45;2021;Antalya;Bachelor;Together;Loyal;Store;Medium Sensitivity;Male;42;70667.15;0;59;166.39;151.13;6;195.77;False
+557;2021;Istanbul;High School;Married;Loyal;Catalog;High Sensitivity;Male;47;24206.8;1;52;145.97;158.9;5;195.84;False
+785;2022;Bursa;High School;Single;New;Catalog;Low Sensitivity;Female;34;26070.09;0;27;205.54;69.35;2;195.85;False
+376;2022;Ankara;Master;Together;Loyal;Web;Low Sensitivity;Male;49;49703.87;0;52;124.72414732593339;52.89;9;196.33;False
+738;2022;Konya;Master;Divorced;Loyal;Web;Low Sensitivity;Male;41;62373.41;0;13;159.45;121.1;6;196.4;True
+274;2023;Izmir;Master;Single;New;Store;Low Sensitivity;Female;39;58139.08;1;37;214.87;98.59;4;196.71;False
+536;2021;Izmir;Bachelor;Married;Loyal;Store;High Sensitivity;Male;39;44114.6;0;22;105.46;212.24;4;196.83;False
+584;2020;Konya;Bachelor;Single;New;Store;Low Sensitivity;Female;45;80886.38;0;25;170.94;97.3;3;197.24;False
+918;2019;Istanbul;High School;Widow;New;Store;Medium Sensitivity;Female;66;73051.93;0;18;197.87;74.24;5;197.3;False
+871;2022;Antalya;High School;Married;New;Store;Medium Sensitivity;Female;41;37904.61;1;12;252.3;65.56;3;197.95;True
+276;2020;Kayseri;Bachelor;Widow;Loyal;Web;Low Sensitivity;Male;48;38365.14;0;19;211.24;114.19;6;198.28;False
+470;2024;Konya;Master;Married;Loyal;Web;Medium Sensitivity;Male;44;52462.86;1;6;213.32;78.14;9;198.67;True
+358;2020;Istanbul;Master;Married;New;Web;Low Sensitivity;Female;31;76544.1;0;35;199.18;88.99;9;198.73;False
+972;2021;Istanbul;Master;Married;Loyal;Store;Medium Sensitivity;Female;49;47340.52189707366;1;38;132.89;111.42;7;199.12;False
+230;2019;Kayseri;Bachelor;Married;Loyal;Store;Low Sensitivity;Male;62;32233.97;0;46;89.61;92.63283551967709;2;199.22;False
+69;2019;Konya;High School;Single;Loyal;Store;High Sensitivity;Female;25;29656.01;0;4;206.89;117.92;5;199.97;True
+81;2020;Kayseri;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;41;39742.93;2;18;263.8;61.84;5;200.1;False
+751;2021;Adana;Master;Married;New;Catalog;Low Sensitivity;Male;45;65017.43;0;74;103.28;174.81;4;200.56;False
+733;2021;Istanbul;Bachelor;Together;Loyal;Store;High Sensitivity;Male;47;53792.37;0;12;83.69;92.63283551967709;4;201.15;False
+255;2024;Bursa;High School;Together;Loyal;Store;High Sensitivity;Female;46;37610.61;1;26;214.94;124.65;3;201.26;False
+446;2020;Gaziantep;Bachelor;Married;Loyal;Catalog;Medium Sensitivity;Male;43;68135.01;0;39;198.18;38.89;5;201.5;False
+529;2021;Adana;Bachelor;Widow;Loyal;Web;High Sensitivity;Female;47;58329.08;0;26;161.25;150.02;6;202.26;False
+244;2020;Ankara;Bachelor;Together;Loyal;Web;Low Sensitivity;Female;34;42271.17;0;15;161.9;161.21;7;202.53;False
+208;2024;Istanbul;Bachelor;Married;Loyal;Store;High Sensitivity;Male;54;64784.51;0;62;209.47;133.18;3;203.09;False
+810;2024;Konya;Master;Single;Loyal;Store;High Sensitivity;Female;40;48813.5;2;9;86.57;92.63283551967709;8;203.3;False
+565;2020;Izmir;Bachelor;Together;New;Catalog;Medium Sensitivity;Female;47;61468.81;0;25;136.4;98.62;9;203.44;True
+4;2023;Istanbul;Master;Married;New;Store;High Sensitivity;Female;44;47340.52189707366;0;35;112.27;157.32;3;203.62;False
+329;2023;Gaziantep;Master;Together;Loyal;Store;Low Sensitivity;Male;53;37219.36;0;27;282.42;63.31;4;203.73;False
+192;2021;Istanbul;High School;Together;Loyal;Web;High Sensitivity;Male;28;36783.54;1;42;202.46;160.56;6;203.89;False
+269;2022;Ankara;Bachelor;Together;Loyal;Store;Low Sensitivity;Female;50;55716.11;2;3;179.8;113.16;6;203.9;False
+191;2024;Istanbul;Basic;Married;Loyal;Web;Medium Sensitivity;Female;55;43042.55;0;31;238.76;103.78;5;204.23;False
+650;2024;Istanbul;Master;Married;Loyal;Catalog;High Sensitivity;Female;36;50955.18;1;19;200.16;45.91;4;204.7;False
+210;2024;Kayseri;Bachelor;Divorced;Loyal;Web;High Sensitivity;Female;35;48355.64;0;9;261.77;50.93;9;205.27;False
+1007;2024;Kayseri;Bachelor;Divorced;Loyal;Web;High Sensitivity;Female;35;48355.64;0;9;261.77;50.93;9;205.27;False
+564;2020;Istanbul;Bachelor;Together;Loyal;Web;Medium Sensitivity;Female;63;25171.69;0;32;114.38;92.63283551967709;9;205.48;False
+573;2023;Ankara;Bachelor;Divorced;Loyal;Web;Medium Sensitivity;Male;33;56532.68;0;18;194.21;117.52;9;205.88;False
+46;2022;Adana;Bachelor;Single;Loyal;Catalog;Medium Sensitivity;Male;31;74701.6;1;20;60.93;157.94;7;208.14;False
+452;2020;Istanbul;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;40;67225.24;3;55;169.41;171.39;8;208.22;False
+728;2021;Izmir;Master;Married;New;Web;High Sensitivity;Female;44;29637.6;1;71;263.89;149.86;7;208.67;False
+130;2021;Konya;Basic;Married;Loyal;Web;Medium Sensitivity;Male;51;13552.98;2;36;252.58;147.27;5;209.16;False
+221;2023;Konya;Phd;Single;New;Catalog;Medium Sensitivity;Male;68;28106.17;1;83;234.7;122.67;6;209.24;False
+980;2023;Ankara;Bachelor;Married;Loyal;Web;Medium Sensitivity;Female;48;61589.14;1;37;171.55;161.23;8;210.1;False
+592;2023;Izmir;High School;Married;Loyal;Catalog;Medium Sensitivity;Male;42;24949.55;0;36;113.2;199.26;7;210.21;False
+296;2024;Istanbul;Bachelor;Single;Loyal;Catalog;High Sensitivity;Male;41;76377.17;0;53;178.74;77.63;5;210.31;False
+350;2022;Istanbul;Master;Together;Loyal;Web;Medium Sensitivity;Male;38;75998.17;0;26;91.25;209.62;9;210.68;True
+30;2023;Istanbul;Bachelor;Divorced;Loyal;Store;Low Sensitivity;Male;53;67580.5;0;24;271.95;39.46;4;210.94;False
+507;2024;Izmir;High School;Married;Loyal;Catalog;High Sensitivity;Female;26;46999.9;1;9;240.47;11.82;2;210.96;False
+819;2024;Istanbul;Master;Widow;Loyal;Store;Medium Sensitivity;Male;38;77145.94;0;7;192.45;86.82;8;211.12;False
+168;2023;Ankara;High School;Married;New;Web;High Sensitivity;Female;40;47005.74;2;16;173.41;161.26;5;212.07;False
+162;2024;Adana;Bachelor;Married;Loyal;Store;High Sensitivity;Female;45;67794.01;0;8;189.2;106.64;4;212.15;False
+355;2022;Antalya;Master;Single;Loyal;Store;High Sensitivity;Male;44;59900.2;0;7;231.97;74.71;6;212.39;True
+374;2022;Ankara;Phd;Married;Loyal;Store;Medium Sensitivity;Female;24;57896.84;0;27;211.94;119.72;3;212.53;False
+314;2021;Kayseri;Bachelor;Together;New;Store;Medium Sensitivity;Male;66;47340.52189707366;0;33;120.1;160.52;4;212.72;False
+73;2021;Istanbul;Master;Married;Loyal;Web;High Sensitivity;Female;43;66722.16;1;44;253.1;84.66;9;212.75;False
+600;2021;Adana;High School;Married;Loyal;Catalog;High Sensitivity;Female;47;41529.64;1;11;155.73;110.12;1;212.84;False
+803;2020;Konya;Bachelor;Together;Loyal;Store;Low Sensitivity;Male;48;48469.66;1;13;213.52;117.85;5;213.23;False
+511;2020;Izmir;Bachelor;Together;New;Web;High Sensitivity;Female;31;50365.56;1;44;34.76;92.63283551967709;6;213.45;False
+236;2021;Istanbul;Master;Single;Loyal;Catalog;Medium Sensitivity;Male;55;85748.03;0;91;129.01;161.26;2;213.65;False
+644;2021;Bursa;Master;Married;New;Store;High Sensitivity;Male;54;72610.27;0;37;263.29;59.95;3;213.67;False
+745;2021;Gaziantep;High School;Married;Loyal;Web;High Sensitivity;Male;35;19596.61;1;11;85.68;92.63283551967709;8;213.71;False
+342;2024;Antalya;Bachelor;Married;New;Store;Medium Sensitivity;Female;42;66866.49;0;20;228.82;86.49;2;214.91;False
+668;2022;Konya;High School;Together;New;Catalog;Medium Sensitivity;Male;40;81494.16;0;44;145.2;103.71;6;215.7;False
+149;2020;Kayseri;Basic;Married;Loyal;Store;High Sensitivity;Male;32;52369.07;0;0;191.46;127.49;2;217.32;False
+620;2023;Eskisehir;Bachelor;Single;Loyal;Store;Low Sensitivity;Male;43;83519.04;0;35;230.29;82.79;5;218.01;False
+405;2021;Istanbul;Bachelor;Single;Loyal;Catalog;Medium Sensitivity;Female;30;49189.5;0;31;147.07;138.85;6;218.01;False
+423;2024;Ankara;High School;Single;Loyal;Catalog;Low Sensitivity;Female;35;42168.34;0;41;259.68;47.91;7;218.31;False
+773;2020;Izmir;High School;Widow;Loyal;Web;High Sensitivity;Male;58;21880.81;0;30;243.5;155.19;3;218.78;False
+271;2020;Bursa;High School;Single;Loyal;Store;Low Sensitivity;Female;18;30539.46;0;14;266.71;103.33;8;219.55;False
+647;2023;Adana;Basic;Married;New;Store;Medium Sensitivity;Female;43;29251.23;0;11;209.95;160.67;2;220.64;False
+671;2024;Istanbul;High School;Single;Loyal;Store;Low Sensitivity;Male;50;62588.96;1;26;212.72;127.16;5;221.41;False
+482;2024;Bursa;Basic;Married;Loyal;Store;Low Sensitivity;Male;37;30580.51;1;36;124.72414732593339;62.53;7;221.62;False
+952;2021;Ankara;Bachelor;Married;Loyal;Catalog;High Sensitivity;Female;52;33912.99;0;15;124.51;174.61;6;222.65;False
+805;2024;Gaziantep;High School;Married;Loyal;Store;Low Sensitivity;Female;53;82722.43;3;46;152.58;182.41;5;222.82;False
+310;2024;Eskisehir;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;38;47340.52189707366;0;22;202.6;77.16;9;223.22;False
+639;2021;Adana;High School;Widow;Loyal;Web;Low Sensitivity;Female;43;31599.55;0;0;275.91;84.25;6;223.37;False
+455;2022;Ankara;Bachelor;Together;Loyal;Web;Low Sensitivity;Male;35;76726.65;0;13;234.75;75.14;8;224.02;True
+493;2023;Adana;Bachelor;Widow;New;Web;High Sensitivity;Male;63;31320.12;0;33;124.72414732593339;55.61;3;224.17;False
+220;2020;Adana;Bachelor;Divorced;Loyal;Web;High Sensitivity;Female;42;47340.52189707366;1;30;173.22;114.79;5;224.62;False
+630;2023;Eskisehir;High School;Married;Loyal;Web;Low Sensitivity;Male;36;36448.23;1;16;114.18;92.63283551967709;5;224.74;True
+987;2021;Istanbul;Master;Married;Loyal;Web;Low Sensitivity;Male;53;50489.13;0;27;211.44;157.38;5;227.04;False
+843;2022;Konya;High School;Together;New;Web;Medium Sensitivity;Male;48;34731.43;0;14;103.8;92.63283551967709;11;227.2;False
+478;2024;Ankara;High School;Married;Loyal;Store;High Sensitivity;Female;34;47340.52189707366;1;0;186.04;73.89;5;227.4;False
+690;2022;Adana;Bachelor;Single;Loyal;Store;Medium Sensitivity;Male;54;79810.57;0;7;219.11;86.01;5;227.46;False
+396;2023;Ankara;Bachelor;Divorced;Loyal;Catalog;Medium Sensitivity;Female;54;31890.3;0;14;238.47;73.45;7;228.67;False
+422;2023;Ankara;Bachelor;Single;Loyal;Catalog;Medium Sensitivity;Female;52;63691.17;0;51;149.94;160.67;6;231.19;False
+657;2024;Istanbul;Bachelor;Single;New;Web;Medium Sensitivity;Male;37;47340.52189707366;0;57;116.47;212.86;3;231.44;False
+153;2019;Antalya;Master;Together;Loyal;Store;High Sensitivity;Male;25;48800.29;1;18;208.14;161.6;6;231.6;False
+596;2020;Izmir;Bachelor;Widow;Loyal;Store;High Sensitivity;Male;73;42823.31;0;0;190.22;168.92;6;231.79;True
+461;2022;Gaziantep;Phd;Together;Loyal;Store;Medium Sensitivity;Female;21;61807.26;1;9;87.63;92.63283551967709;5;233.5;False
+418;2022;Kayseri;Master;Married;Loyal;Web;Medium Sensitivity;Male;44;47340.52189707366;0;25;232.55;82.27;9;233.65;False
+623;2022;Gaziantep;High School;Single;New;Store;High Sensitivity;Female;36;28660.23;0;27;175.35;92.63283551967709;5;234.19;False
+710;2021;Istanbul;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;37;85027.51;0;10;250.18;64.59;6;235.15;True
+257;2023;Izmir;Bachelor;Married;Loyal;Catalog;Low Sensitivity;Male;44;71227.49;0;23;129.99;146.86;3;235.45;False
+105;2023;Istanbul;Bachelor;Divorced;Loyal;Store;Low Sensitivity;Male;18;28333.37;0;5;149.77;92.63283551967709;8;235.9;False
+532;2023;Ankara;Bachelor;Divorced;New;Catalog;Medium Sensitivity;Female;23;39042.34;0;47;255.25;95.67;6;236.04;False
+204;2021;Ankara;Bachelor;Married;Loyal;Catalog;Medium Sensitivity;Male;38;44423.26;0;40;199.59;136.26;5;236.26;False
+39;2024;Bursa;Phd;Single;Loyal;Web;Low Sensitivity;Male;47;36767.2;0;33;124.72414732593339;73.99;9;236.35;True
+593;2023;Izmir;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;25;89002.51;0;3;231.41;73.53;9;237.12;False
+9;2022;Izmir;Basic;Single;Loyal;Catalog;Medium Sensitivity;Male;47;32828.12;0;16;164.24;164.06;5;237.23;False
+614;2019;Istanbul;Basic;Divorced;Loyal;Web;Low Sensitivity;Male;37;47340.52189707366;0;13;188.84;100.07;7;237.63;True
+660;2022;Bursa;Master;Single;Loyal;Store;Medium Sensitivity;Male;57;61528.82;1;4;172.04;175.08;4;237.74;False
+850;2020;Istanbul;High School;Single;Loyal;Store;Low Sensitivity;Female;35;49135.9;0;1;186.37;178.28;6;239.27;True
+606;2024;Antalya;Bachelor;Together;Loyal;Store;Low Sensitivity;Female;33;52196.37;0;15;262.61;113.6;8;239.67;True
+291;2022;Istanbul;Bachelor;Single;Loyal;Store;Low Sensitivity;Female;42;66363.65;2;16;187.27;171.19;7;240.64;False
+881;2020;Bursa;Master;Married;Loyal;Store;High Sensitivity;Male;59;44420.96;1;43;213.31;208.01;5;241.46;True
+473;2022;Eskisehir;Master;Married;Loyal;Store;Low Sensitivity;Male;33;47340.52189707366;0;15;151.63;163.88;4;243.01;True
+637;2022;Adana;Bachelor;Married;Loyal;Web;High Sensitivity;Male;33;22858.04;0;3;275.89;136.06;4;243.06;False
+610;2019;Istanbul;Master;Married;Loyal;Web;Medium Sensitivity;Female;49;47340.52189707366;0;20;185.61;113.72;8;243.47;False
+60;2020;Konya;Bachelor;Single;Loyal;Catalog;Low Sensitivity;Female;47;64901.67;0;41;194.7;126.72;6;244.1;True
+311;2023;Istanbul;Master;Widow;Loyal;Catalog;High Sensitivity;Male;61;56747.13;0;14;268.73;37.2;8;245.26;False
+609;2020;Ankara;Phd;Together;Loyal;Web;High Sensitivity;Female;49;47340.52189707366;0;29;221.22;112.43;6;252.24;False
+42;2023;Ankara;Bachelor;Divorced;Loyal;Store;Low Sensitivity;Male;38;47340.52189707366;1;12;199.75;133.75;7;254.87;False
+792;2020;Adana;Bachelor;Married;Loyal;Store;Low Sensitivity;Female;39;54220.85;1;57;197.83;92.63283551967709;6;256.58;True
+643;2021;Izmir;High School;Single;Loyal;Store;Low Sensitivity;Female;36;58672.44;0;18;236.71;164.94;2;257.05;True
+898;2024;Konya;Master;Married;Loyal;Catalog;Low Sensitivity;Female;30;47340.52189707366;0;30;156.49;127.18;3;258.93;False
+371;2019;Antalya;Bachelor;Married;New;Web;Medium Sensitivity;Female;49;58362.36;0;28;161.21;92.63283551967709;6;259.09;False
+19;2023;Istanbul;Bachelor;Together;Loyal;Store;Medium Sensitivity;Male;41;50932.05;0;0;235.9;164.11;6;260.75;False
+144;2019;Kayseri;Bachelor;Married;Loyal;Web;Low Sensitivity;Female;36;50138.89;1;33;244.27;192.95;10;260.78;False
+528;2023;Ankara;Master;Married;Loyal;Web;Medium Sensitivity;Female;53;80925.19;0;12;164.77;205.13;9;260.99;False
+177;2021;Izmir;Basic;Single;Loyal;Web;High Sensitivity;Female;37;60243.29;0;8;124.72414732593339;95.24;11;262.12;False
+194;2024;Eskisehir;Master;Married;Loyal;Web;Medium Sensitivity;Male;53;67812.59;0;18;275.26;122.9;12;262.44;False
+880;2020;Ankara;Master;Married;Loyal;Store;Medium Sensitivity;Female;52;82334.83;0;30;215.46;178.77;4;264.69;False
+11;2024;Izmir;High School;Married;Loyal;Store;Medium Sensitivity;Male;36;53292.63;1;22;124.72414732593339;101.82;2;265.08;False
+481;2023;Ankara;Phd;Married;New;Web;Medium Sensitivity;Female;37;68617.65;2;16;275.04;126.0;6;265.87;False
+28;2022;Gaziantep;Bachelor;Married;Loyal;Web;Medium Sensitivity;Male;39;60715.66;1;48;200.5;92.63283551967709;9;267.25;True
+150;2021;Adana;Bachelor;Married;Loyal;Web;High Sensitivity;Male;52;55631.75;1;15;281.89;143.39;7;269.41;False
+330;2024;Bursa;Master;Single;Loyal;Catalog;Low Sensitivity;Male;31;62951.21;0;27;258.32;102.64;5;272.69;False
+726;2021;Bursa;Bachelor;Married;Loyal;Store;High Sensitivity;Female;49;63151.38;0;45;201.58;92.63283551967709;5;273.43;False
+251;2023;Ankara;High School;Married;Loyal;Store;Low Sensitivity;Male;36;87145.94;0;49;238.38;186.12;8;273.79;False
+41;2023;Izmir;Bachelor;Single;Loyal;Catalog;Medium Sensitivity;Female;46;19656.34;0;51;124.72414732593339;120.06;6;276.32;False
+562;2019;Konya;High School;Married;New;Web;High Sensitivity;Male;46;35729.82;0;21;264.92;209.11;5;276.7;False
+492;2019;Ankara;Master;Single;Loyal;Store;High Sensitivity;Male;46;76601.09;0;41;283.92;159.94;8;280.8;False
+818;2019;Eskisehir;Bachelor;Single;Loyal;Store;High Sensitivity;Male;49;73531.56;0;16;218.23;207.28;7;283.26;True
+959;2021;Kayseri;High School;Divorced;Loyal;Catalog;Medium Sensitivity;Female;40;43008.78;1;33;167.97;92.63283551967709;10;283.57;False
+402;2024;Istanbul;Bachelor;Married;Loyal;Store;Medium Sensitivity;Female;32;52834.18;1;15;124.72414732593339;149.87;4;284.18;False
+674;2021;Istanbul;High School;Divorced;Loyal;Catalog;High Sensitivity;Female;40;41479.44;0;31;184.27;92.63283551967709;7;284.97;False
+940;2022;Istanbul;Phd;Married;New;Web;High Sensitivity;Male;42;41569.1;0;41;228.68;92.63283551967709;4;285.69;False
+947;2022;Antalya;High School;Married;New;Catalog;Low Sensitivity;Male;36;86197.71;0;42;162.4;206.39;5;286.59;False
+434;2022;Istanbul;Bachelor;Married;Loyal;Catalog;Low Sensitivity;Male;47;56034.1;1;16;124.72414732593339;95.76;5;290.56;False
+365;2024;Konya;Bachelor;Divorced;Loyal;Catalog;Low Sensitivity;Male;29;47340.52189707366;0;10;183.2;111.9;5;138.03003027245208;False
+466;2022;Eskisehir;High School;Divorced;New;Catalog;Medium Sensitivity;Female;43;24278.18;0;27;124.72414732593339;59.13;5;138.03003027245208;False
+872;2019;Bursa;Bachelor;Together;New;Catalog;Low Sensitivity;Male;60;49852.94;0;24;124.72414732593339;58.57;1;138.03003027245208;False
+301;2024;Istanbul;High School;Married;Loyal;Web;Medium Sensitivity;Male;24;56014.53;1;29;278.49;92.63283551967709;6;138.03003027245208;False
+286;2022;Istanbul;Master;Together;Loyal;Catalog;Medium Sensitivity;Female;30;81956.7;0;18;165.94;92.63283551967709;3;138.03003027245208;True
+442;2023;Istanbul;Master;Married;Loyal;Catalog;Low Sensitivity;Male;45;47617.99;0;44;124.72414732593339;168.66;6;138.03003027245208;False
+410;2022;Konya;Bachelor;Married;Loyal;Catalog;High Sensitivity;Female;32;33813.93;0;63;124.72414732593339;92.63283551967709;4;138.03003027245208;False
+580;2021;Gaziantep;Bachelor;Single;Loyal;Store;High Sensitivity;Male;44;85823.94;0;26;124.72414732593339;198.63;8;138.03003027245208;False
+200;2021;Istanbul;Phd;Single;New;Store;Medium Sensitivity;Female;51;35269.56;0;44;124.72414732593339;92.63283551967709;7;138.03003027245208;False
+944;2020;Izmir;Master;Married;Loyal;Catalog;Medium Sensitivity;Male;49;62515.24;2;29;225.47;92.63283551967709;6;138.03003027245208;False
